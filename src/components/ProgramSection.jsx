@@ -29,8 +29,8 @@ export default function ProgramSection() {
           </h2>
 
           {/* Styled Editable Placeholder Box */}
-          <div className="placeholder-editor-box rounded-3xl p-6 sm:p-8 text-left shadow-sm">
-            <div className="flex items-center justify-between gap-2 mb-3">
+          <div className="placeholder-editor-box rounded-3xl p-6 sm:p-8 text-left shadow-md relative overflow-hidden">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <span className="inline-flex items-center gap-1.5 text-xs font-display font-bold uppercase tracking-wider s-text-gold">
                 <PenLine className="w-3.5 h-3.5" />
                 Program Introduction Section
@@ -79,8 +79,8 @@ export default function ProgramSection() {
 
             {/* Supporting Diagnostic Imaging Visual */}
             <div className="lg:col-span-5">
-              <div className="rounded-3xl overflow-hidden border s-border shadow-xl s-bg-card p-3 group">
-                <div className="rounded-2xl overflow-hidden aspect-[4/3] relative bg-slate-900">
+              <div className="rounded-3xl overflow-hidden border s-border shadow-2xl shadow-slate-900/10 s-bg-card p-3 group">
+                <div className="rounded-2xl overflow-hidden aspect-[4/3] relative bg-slate-900 ring-1 ring-black/5">
                   <img
                     src="/images/diagnostic-suite.jpg"
                     alt="Medical Ultrasound Equipment & Diagnostic Suite"

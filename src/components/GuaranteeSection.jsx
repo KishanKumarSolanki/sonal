@@ -6,7 +6,8 @@ export default function GuaranteeSection({ onOpenEnroll }) {
     <section id="guarantee" className="s-bg-page py-16 sm:py-24">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <div className="rounded-3xl s-bg-card border-2 border-amber-400/50 shadow-2xl p-7 sm:p-12 text-center space-y-7 relative overflow-hidden">
+          <div className="rounded-3xl s-bg-card border-2 border-amber-400/55 shadow-2xl shadow-slate-900/10 p-7 sm:p-12 lg:p-14 text-center space-y-7 relative overflow-hidden">
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-amber-400/80 to-transparent" />
             {/* Subtle Corner Luxury Accent Glow */}
             <div className="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-amber-400/10 blur-3xl pointer-events-none" />
             <div className="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-teal-500/10 blur-3xl pointer-events-none" />

@@ -64,16 +64,21 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
 
         {/* Highlighted 3-Question Clinical Doubt Cards */}
         <Reveal className="my-12 sm:my-16">
-          <p className="text-center font-display font-bold text-lg sm:text-xl s-text-heading mb-6">
+          <p className="text-center font-display font-bold text-lg sm:text-xl s-text-heading mb-7">
             Now you have questions:
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
-            {CLINICAL_QUESTIONS.map((item) => {
+            {CLINICAL_QUESTIONS.map((item, idx) => {
               const { Icon, boxClass } = QUESTION_ICONS[item.accent];
               return (
-                <div key={item.id} className="luxury-card rounded-2xl p-6 relative overflow-hidden">
-                  <div className={`w-11 h-11 rounded-xl ${boxClass} flex items-center justify-center mb-4`}>
-                    <Icon className="w-5 h-5" />
+                <div key={item.id} className="luxury-card rounded-2xl p-6 sm:p-7 relative overflow-hidden">
+                  <div className="flex items-center justify-between mb-5">
+                    <div className={`w-11 h-11 rounded-xl ${boxClass} flex items-center justify-center`}>
+                      <Icon className="w-5 h-5" />
+                    </div>
+                    <span className="font-display font-bold text-xs tracking-widest s-text-muted/60">
+                      0{idx + 1}
+                    </span>
                   </div>
                   <p className="font-display font-bold text-base sm:text-lg s-text-heading leading-snug">
                     {item.question}
@@ -85,7 +90,8 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
         </Reveal>
 
         {/* Continuation Narrative Card */}
-        <Reveal className="rounded-3xl s-bg-subtle border s-border p-6 sm:p-10 lg:p-12 space-y-5 text-base sm:text-lg s-text-body leading-relaxed shadow-sm">
+        <Reveal className="rounded-3xl s-bg-subtle border s-border p-6 sm:p-10 lg:p-14 space-y-5 text-base sm:text-lg s-text-body leading-relaxed shadow-lg shadow-slate-900/5 relative overflow-hidden">
+          <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-amber-400/50 to-transparent" />
           <p className="font-semibold s-text-heading text-lg sm:text-xl">
             And this isn't necessarily a one-time situation.
           </p>

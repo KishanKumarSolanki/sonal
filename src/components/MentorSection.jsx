@@ -9,7 +9,7 @@ export default function MentorSection() {
     <section id="mentor" className="s-bg-section py-16 sm:py-24 border-b s-border">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal>
-          <div className="rounded-3xl s-bg-card border s-border shadow-xl overflow-hidden">
+          <div className="rounded-3xl s-bg-card border s-border shadow-2xl shadow-slate-900/8 overflow-hidden relative">
             <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
               {/* Left Portrait Column */}
               <div className="lg:col-span-5 s-bg-dark-elevated relative min-h-[380px] flex flex-col justify-end p-6 text-white group overflow-hidden">
