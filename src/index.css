@@ -33,7 +33,39 @@
 body {
   background-color: var(--bg-page);
   color: var(--text-body);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
   transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+::selection {
+  color: #061021;
+  background: #e7ce7c;
+}
+
+.brand-monogram {
+  background: radial-gradient(circle at 35% 25%, rgba(255, 255, 255, 0.14), transparent 56%), #102442;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 5px 16px rgba(0, 0, 0, 0.2);
+}
+
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: #e7ce7c;
+  content: '';
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+.nav-link:hover::after {
+  transform: scaleX(1);
 }
 
 /* Semantic Utility Bindings */
@@ -108,14 +140,15 @@ body {
 }
 
 .gold-rim-card {
-  background: linear-gradient(135deg, rgba(226, 192, 91, 0.65) 0%, rgba(201, 162, 39, 0.18) 50%, color-mix(in srgb, var(--accent-primary) 45%, transparent) 100%);
+  background: linear-gradient(135deg, rgba(201, 162, 39, 0.62) 0%, rgba(226, 232, 240, 0.9) 50%, color-mix(in srgb, var(--accent-primary) 42%, transparent) 100%);
   padding: 1.5px;
   border-radius: 1.5rem;
+  box-shadow: 0 14px 36px -14px rgba(11, 29, 58, 0.1);
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
 }
 .gold-rim-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 22px 44px -14px rgba(0, 0, 0, 0.55), 0 0 24px -6px rgba(201, 162, 39, 0.22);
+  box-shadow: 0 24px 48px -16px rgba(11, 29, 58, 0.18), 0 0 24px -6px rgba(201, 162, 39, 0.22);
 }
 
 .placeholder-editor-box {

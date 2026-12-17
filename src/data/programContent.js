@@ -31,7 +31,8 @@ export const PROGRAM_PILLARS = [
     description:
       'Step-by-step fetal ultrasound protocols, anomaly checklists, and systematic scanning frameworks.',
     iconName: 'film',
-    accentClass: 'bg-teal-500/15 s-text-primary',
+    rimClass: 'bg-gradient-to-br from-teal-300/80 via-teal-500/40 to-amber-300/60 shadow-lg shadow-teal-600/20',
+    accentClass: 'bg-gradient-to-br from-teal-500 to-teal-700 text-white',
   },
   {
     id: 'cases',
@@ -39,7 +40,8 @@ export const PROGRAM_PILLARS = [
     description:
       'Interactive real-world case reviews where unusual ultrasound findings are analyzed in depth.',
     iconName: 'messages',
-    accentClass: 'bg-amber-500/15 text-amber-600',
+    rimClass: 'bg-gradient-to-br from-amber-200 via-amber-400/70 to-amber-600/50 shadow-lg shadow-amber-500/20',
+    accentClass: 'bg-gradient-to-br from-amber-300 via-amber-400 to-amber-600 text-[#081428]',
   },
   {
     id: 'guidance',
@@ -47,7 +49,8 @@ export const PROGRAM_PILLARS = [
     description:
       'Personal clarity when you encounter tricky cases and need an experienced perspective.',
     iconName: 'userCheck',
-    accentClass: 'bg-indigo-500/15 text-indigo-600',
+    rimClass: 'bg-gradient-to-br from-amber-300/75 via-slate-400/40 to-teal-400/60 shadow-lg shadow-slate-900/18',
+    accentClass: 'bg-gradient-to-br from-[#0B1D3A] to-[#173668] text-amber-200',
   },
   {
     id: 'pace',
@@ -55,7 +58,8 @@ export const PROGRAM_PILLARS = [
     description:
       'Designed for busy radiologists and sonologists balancing daily scan lists and family commitments.',
     iconName: 'clock',
-    accentClass: 'bg-emerald-500/15 text-emerald-600',
+    rimClass: 'bg-gradient-to-br from-emerald-300/80 via-teal-400/40 to-amber-300/55 shadow-lg shadow-emerald-600/20',
+    accentClass: 'bg-gradient-to-br from-emerald-500 to-teal-700 text-white',
   },
 ];
 

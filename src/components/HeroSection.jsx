@@ -8,11 +8,52 @@ import {
   UserCheck,
 } from 'lucide-react';
 
+const TRUST_PILLS = [
+  {
+    label: 'Case-Based Modules',
+    Icon: Laptop,
+    iconClass: 'text-teal-300',
+  },
+  {
+    label: 'Direct Mentor Clarity',
+    Icon: UserCheck,
+    iconClass: 'text-amber-300',
+  },
+  {
+    label: '30-Day Guarantee',
+    Icon: ShieldCheck,
+    iconClass: 'text-teal-300',
+  },
+];
+
+function TrustPills({ className = '' }) {
+  return (
+    <div
+      className={`pt-4 border-t border-white/15 grid-cols-3 gap-2 sm:gap-3 max-w-xl mx-auto lg:mx-0 text-[11px] sm:text-xs font-medium text-white/95 ${className}`}
+    >
+      {TRUST_PILLS.map((pill) => {
+        const Icon = pill.Icon;
+        return (
+          <div
+            key={pill.label}
+            className="liquid-glass-pill rounded-2xl px-2 py-2.5 sm:px-3.5 sm:py-3 flex flex-col items-center justify-center text-center gap-1.5 sm:gap-2"
+          >
+            <span className="w-7 h-7 sm:w-8 sm:h-8 rounded-xl bg-white/[0.08] border border-white/15 flex items-center justify-center shrink-0">
+              <Icon className={`w-3.5 h-3.5 sm:w-4 sm:h-4 ${pill.iconClass}`} />
+            </span>
+            <span className="leading-tight">{pill.label}</span>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 export default function HeroSection({ onOpenEnroll }) {
   const [imgError, setImgError] = useState(false);
 
   return (
-    <section className="s-hero-bg relative overflow-hidden text-white border-b border-amber-400/20">
+    <section id="top" className="s-hero-bg relative overflow-hidden text-white border-b border-amber-400/20">
       {/* Layered Atmospheric Clinical Backgrounds */}
       <div className="clinical-grid-pattern absolute inset-0 pointer-events-none opacity-75" />
       <div className="hero-radial-glow absolute inset-0 pointer-events-none" />
@@ -68,25 +109,12 @@ export default function HeroSection({ onOpenEnroll }) {
               </div>
             </div>
 
-            {/* Liquid Glass Micro-Trust Pills */}
-            <div className="pt-4 border-t border-white/15 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-xl mx-auto lg:mx-0 text-xs font-medium text-white/95">
-              <div className="liquid-glass-pill rounded-2xl px-3.5 py-2.5 flex items-center justify-center gap-2">
-                <Laptop className="w-4 h-4 text-teal-300 shrink-0" />
-                <span>Case-Based Modules</span>
-              </div>
-              <div className="liquid-glass-pill rounded-2xl px-3.5 py-2.5 flex items-center justify-center gap-2">
-                <UserCheck className="w-4 h-4 text-amber-300 shrink-0" />
-                <span>Direct Mentor Clarity</span>
-              </div>
-              <div className="liquid-glass-pill rounded-2xl px-3.5 py-2.5 flex items-center justify-center gap-2">
-                <ShieldCheck className="w-4 h-4 text-teal-300 shrink-0" />
-                <span>30-Day Guarantee</span>
-              </div>
-            </div>
+            {/* Desktop Liquid Glass Micro-Trust Pills */}
+            <TrustPills className="hidden lg:grid" />
           </div>
 
-          {/* Right 50%: Clean Borderless Clinical Image */}
-          <div className="w-full">
+          {/* Right 50%: Clean Borderless Clinical Image + Mobile Micro-Trust Pills Below */}
+          <div className="w-full space-y-6">
             <div className="relative mx-auto max-w-lg lg:max-w-none group">
               {/* Soft Multi-Tone Halo */}
               <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-tr from-teal-500/30 via-amber-400/15 to-indigo-500/20 blur-2xl opacity-80 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
@@ -95,9 +123,9 @@ export default function HeroSection({ onOpenEnroll }) {
               <div className="relative rounded-3xl overflow-hidden aspect-[4/3] bg-slate-900 shadow-2xl">
                 {!imgError ? (
                   <img
-                    src="/images/hero-doctors-bg.jpg"
-                    alt="Fetal Medicine Specialist Doctors & Clinical Mentorship Cohort"
-                    className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-700"
+                    src="/images/clinical-scan-review.jpg"
+                    alt="A fetal medicine specialist reviewing an ultrasound scan"
+                    className="w-full h-full object-cover object-[58%_center] group-hover:scale-[1.03] transition-transform duration-700"
                     onError={() => setImgError(true)}
                   />
                 ) : (
@@ -111,10 +139,16 @@ export default function HeroSection({ onOpenEnroll }) {
                   </div>
                 )}
 
+                <div className="absolute left-5 top-5 inline-flex items-center gap-2 rounded-full border border-white/20 bg-slate-950/45 px-3.5 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/90 backdrop-blur-md sm:left-6 sm:top-6 sm:text-[11px]">
+                  <span className="h-1.5 w-1.5 rounded-full bg-teal-300" /> Case-led learning
+                </div>
                 {/* Subtle Bottom Gradient Vignette */}
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/25 via-transparent to-transparent pointer-events-none" />
               </div>
             </div>
+
+            {/* Mobile/Tablet Liquid Glass Micro-Trust Pills After Image */}
+            <TrustPills className="grid lg:hidden" />
           </div>
         </div>
       </div>

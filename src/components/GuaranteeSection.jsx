@@ -1,125 +1,165 @@
-import { ShieldCheck } from 'lucide-react';
+import { ArrowRight, CheckCircle2, Lock, ShieldCheck, Sparkles } from 'lucide-react';
 import Reveal from './Reveal';
+
+const GUARANTEE_STEPS = [
+  'Join & Access Modules',
+  'Experience for 30 Days',
+  '100% Refund Protection',
+];
 
 export default function GuaranteeSection({ onOpenEnroll }) {
   return (
-    <section id="guarantee" className="s-bg-page py-16 sm:py-24">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <Reveal>
-          <div className="rounded-3xl s-bg-card border-2 border-amber-400/55 shadow-2xl shadow-slate-900/10 p-7 sm:p-12 lg:p-14 text-center space-y-7 relative overflow-hidden">
-            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-amber-400/80 to-transparent" />
-            {/* Subtle Corner Luxury Accent Glow */}
-            <div className="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-amber-400/10 blur-3xl pointer-events-none" />
-            <div className="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-teal-500/10 blur-3xl pointer-events-none" />
+    <section id="guarantee" className="s-bg-page py-16 sm:py-24 relative overflow-hidden">
+      {/* Subtle Ambient Section Halo */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[540px] h-[540px] rounded-full bg-amber-400/10 blur-3xl pointer-events-none" />
 
-            {/* Custom Luxury Gold-and-Navy SVG "30-Day 100% Money-Back Guarantee" Seal */}
-            <div className="flex justify-center relative z-10">
-              <div className="relative w-28 h-28 sm:w-32 sm:h-32">
-                <svg
-                  viewBox="0 0 140 140"
-                  className="w-full h-full drop-shadow-lg"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <defs>
-                    <linearGradient id="goldSealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                      <stop offset="0%" stopColor="#F3E5AB" />
-                      <stop offset="50%" stopColor="#C9A227" />
-                      <stop offset="100%" stopColor="#9A7815" />
-                    </linearGradient>
-                  </defs>
-                  <circle cx="70" cy="70" r="64" fill="url(#goldSealGrad)" />
-                  <circle cx="70" cy="70" r="56" fill="#0B1D3A" stroke="#F3E5AB" strokeWidth="2" />
-                  <circle
-                    cx="70"
-                    cy="70"
-                    r="49"
-                    fill="none"
-                    stroke="#C9A227"
-                    strokeWidth="1"
-                    strokeDasharray="3 3"
-                  />
-                  <text
-                    x="70"
-                    y="54"
-                    textAnchor="middle"
-                    fill="#F3E5AB"
-                    fontFamily="Plus Jakarta Sans, sans-serif"
-                    fontWeight="800"
-                    fontSize="22"
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <Reveal>
+          {/* Outer Metallic Champagne-Gold Rim */}
+          <div className="rounded-[34px] p-[2px] bg-gradient-to-br from-amber-300/80 via-slate-200/90 to-teal-500/50 shadow-2xl shadow-slate-900/10">
+            <div className="rounded-[32px] bg-gradient-to-b from-white via-[#FFFDF8] to-[#F4F8FB] p-7 sm:p-12 lg:p-14 text-center space-y-8 relative overflow-hidden">
+              {/* Soft Golden Spotlight Behind Seal */}
+              <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-80 h-80 rounded-full bg-amber-300/20 blur-3xl pointer-events-none" />
+
+              {/* Top Eyebrow */}
+              <div className="relative z-10 flex items-center justify-center gap-3">
+                <div className="h-px w-10 bg-gradient-to-r from-transparent to-amber-400/60" />
+                <span className="s-badge inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-display font-bold uppercase tracking-[0.16em]">
+                  <Sparkles className="w-3.5 h-3.5 s-text-gold" />
+                  Risk-Free Enrollment Promise
+                </span>
+                <div className="h-px w-10 bg-gradient-to-l from-transparent to-amber-400/60" />
+              </div>
+
+              {/* Custom Luxury Gold-and-Navy SVG Seal With Orbital Halo */}
+              <div className="flex justify-center relative z-10">
+                <div className="relative w-32 h-32 sm:w-36 sm:h-36">
+                  <div className="absolute -inset-4 rounded-full bg-amber-400/20 blur-xl pointer-events-none" />
+                  <div className="absolute -inset-2.5 rounded-full border border-amber-400/35 pointer-events-none" />
+                  <div className="absolute -inset-5 rounded-full border border-dashed border-amber-400/25 pointer-events-none" />
+                  <svg
+                    viewBox="0 0 140 140"
+                    className="w-full h-full drop-shadow-xl relative z-10"
+                    xmlns="http://www.w3.org/2000/svg"
                   >
-                    100%
-                  </text>
-                  <text
-                    x="70"
-                    y="72"
-                    textAnchor="middle"
-                    fill="#FFFFFF"
-                    fontFamily="Plus Jakarta Sans, sans-serif"
-                    fontWeight="700"
-                    fontSize="9.5"
-                    letterSpacing="1.2"
+                    <defs>
+                      <linearGradient id="goldSealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stopColor="#F8ECC2" />
+                        <stop offset="50%" stopColor="#D4AF37" />
+                        <stop offset="100%" stopColor="#9A7815" />
+                      </linearGradient>
+                    </defs>
+                    <circle cx="70" cy="70" r="64" fill="url(#goldSealGrad)" />
+                    <circle cx="70" cy="70" r="56" fill="#081428" stroke="#F8ECC2" strokeWidth="2" />
+                    <circle
+                      cx="70"
+                      cy="70"
+                      r="49"
+                      fill="none"
+                      stroke="#D4AF37"
+                      strokeWidth="1"
+                      strokeDasharray="3 3"
+                    />
+                    <text
+                      x="70"
+                      y="54"
+                      textAnchor="middle"
+                      fill="#F8ECC2"
+                      fontFamily="Plus Jakarta Sans, sans-serif"
+                      fontWeight="800"
+                      fontSize="22"
+                    >
+                      100%
+                    </text>
+                    <text
+                      x="70"
+                      y="72"
+                      textAnchor="middle"
+                      fill="#FFFFFF"
+                      fontFamily="Plus Jakarta Sans, sans-serif"
+                      fontWeight="700"
+                      fontSize="9.5"
+                      letterSpacing="1.2"
+                    >
+                      MONEY-BACK
+                    </text>
+                    <text
+                      x="70"
+                      y="85"
+                      textAnchor="middle"
+                      fill="#FFFFFF"
+                      fontFamily="Plus Jakarta Sans, sans-serif"
+                      fontWeight="700"
+                      fontSize="9.5"
+                      letterSpacing="1.2"
+                    >
+                      GUARANTEE
+                    </text>
+                    <rect x="42" y="93" width="56" height="15" rx="7.5" fill="url(#goldSealGrad)" />
+                    <text
+                      x="70"
+                      y="103.5"
+                      textAnchor="middle"
+                      fill="#061021"
+                      fontFamily="Plus Jakarta Sans, sans-serif"
+                      fontWeight="800"
+                      fontSize="8.5"
+                    >
+                      30 DAYS
+                    </text>
+                  </svg>
+                </div>
+              </div>
+
+              {/* Exact Guarantee Copy */}
+              <div className="space-y-4 max-w-2xl mx-auto relative z-10">
+                <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-[42px] s-text-heading tracking-tight">
+                  100% Money-Back Guarantee
+                </h2>
+                <p className="font-display font-bold text-lg sm:text-xl s-text-primary leading-snug">
+                  This program comes with a 100% Money-Back Guarantee for 30 Days.
+                </p>
+                <div className="space-y-2 text-base sm:text-lg s-text-body leading-relaxed">
+                  <p>Join the program and experience it.</p>
+                  <p>
+                    In case you don't like the program within the first 30 days, you'll get your money back.
+                  </p>
+                </div>
+              </div>
+
+              {/* 3-Column Light Pearl Protection Strip */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-2xl mx-auto relative z-10">
+                {GUARANTEE_STEPS.map((label) => (
+                  <div
+                    key={label}
+                    className="rounded-2xl bg-white/95 border s-border px-4 py-3 flex items-center justify-center gap-2 text-xs font-display font-semibold s-text-heading shadow-xs"
                   >
-                    MONEY-BACK
-                  </text>
-                  <text
-                    x="70"
-                    y="85"
-                    textAnchor="middle"
-                    fill="#FFFFFF"
-                    fontFamily="Plus Jakarta Sans, sans-serif"
-                    fontWeight="700"
-                    fontSize="9.5"
-                    letterSpacing="1.2"
+                    <CheckCircle2 className="w-4 h-4 s-text-primary shrink-0" />
+                    <span>{label}</span>
+                  </div>
+                ))}
+              </div>
+
+              {/* Final High-Impact Shimmer Gold CTA Button */}
+              <div className="pt-2 relative z-10 space-y-4">
+                <div>
+                  <button
+                    type="button"
+                    onClick={onOpenEnroll}
+                    className="s-btn-gold hero-shimmer-btn group w-full sm:w-auto inline-flex items-center justify-center gap-3 font-display font-extrabold text-sm sm:text-lg lg:text-xl px-8 sm:px-12 py-5 rounded-2xl transition-all duration-300 cursor-pointer"
                   >
-                    GUARANTEE
-                  </text>
-                  <rect x="42" y="93" width="56" height="15" rx="7.5" fill="url(#goldSealGrad)" />
-                  <text
-                    x="70"
-                    y="103.5"
-                    textAnchor="middle"
-                    fill="#061021"
-                    fontFamily="Plus Jakarta Sans, sans-serif"
-                    fontWeight="800"
-                    fontSize="8.5"
-                  >
-                    30 DAYS
-                  </text>
-                </svg>
+                    <span>YES ! I WANT TO Join the Mentorship Program</span>
+                    <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform shrink-0" />
+                  </button>
+                </div>
+
+                <div className="inline-flex items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-white border s-border text-xs sm:text-sm s-text-muted shadow-xs">
+                  <ShieldCheck className="w-4 h-4 s-text-primary shrink-0" />
+                  <span>To enroll in this program, you must be PCPNDT registered</span>
+                  <Lock className="w-3.5 h-3.5 s-text-gold hidden sm:inline" />
+                </div>
               </div>
             </div>
-
-            {/* Exact Guarantee Copy */}
-            <div className="space-y-4 max-w-2xl mx-auto relative z-10">
-              <h2 className="font-serif font-bold text-3xl sm:text-4xl s-text-heading">
-                100% Money-Back Guarantee
-              </h2>
-              <p className="font-display font-bold text-lg sm:text-xl s-text-primary">
-                This program comes with a 100% Money-Back Guarantee for 30 Days.
-              </p>
-              <p className="text-base sm:text-lg s-text-body leading-relaxed">
-                Join the program and experience it.
-              </p>
-              <p className="text-base sm:text-lg s-text-body leading-relaxed">
-                In case you don't like the program within the first 30 days, you'll get your money back.
-              </p>
-            </div>
-
-            {/* Final High-Impact CTA Button */}
-            <div className="pt-3 relative z-10">
-              <button
-                type="button"
-                onClick={onOpenEnroll}
-                className="s-btn-gold w-full sm:w-auto inline-flex items-center justify-center gap-3 font-display font-extrabold text-sm sm:text-lg lg:text-xl px-8 sm:px-12 py-5 rounded-2xl transition-all duration-300 cursor-pointer"
-              >
-                <span>&laquo; YES ! I WANT TO Join the Mentorship Program &raquo;</span>
-              </button>
-            </div>
-
-            <p className="text-xs sm:text-sm s-text-muted flex items-center justify-center gap-2 pt-1 relative z-10">
-              <ShieldCheck className="w-4 h-4 s-text-primary shrink-0" />
-              <span>To enroll in this program, you must be PCPNDT registered</span>
-            </p>
           </div>
         </Reveal>
       </div>
