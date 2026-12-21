@@ -159,7 +159,7 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
           </div>
         </Reveal>
 
-        {/* Continuation Narrative Card — Light Pearl & Logo-Spectrum Editorial Showcase */}
+        {/* Continuation Narrative Card — Concise 2-Beat Editorial Showcase With 2 Custom Images */}
         <Reveal>
           <div className="rounded-[30px] p-[1.5px] bg-gradient-to-br from-blue-600/45 via-rose-500/35 to-amber-400/60 shadow-2xl shadow-slate-900/10">
             <div className="rounded-[28.5px] bg-gradient-to-br from-white via-[#FCFDFE] to-[#F5F8FD] p-6 sm:p-10 lg:p-12 relative overflow-hidden">
@@ -167,99 +167,93 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
               <div className="absolute -top-20 right-[-5%] w-72 h-72 rounded-full bg-rose-500/7 blur-3xl pointer-events-none" />
               <div className="absolute -bottom-20 left-[-5%] w-72 h-72 rounded-full bg-amber-400/9 blur-3xl pointer-events-none" />
 
-              <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-11 items-center">
-                {/* Left Narrative Column — Structured Light Story Panels */}
-                <div className="lg:col-span-7 space-y-5">
-                  <h3 className="font-serif font-bold s-text-heading text-2xl sm:text-[28px] leading-snug">
+              <div className="relative z-10 space-y-10">
+                {/* Concise Section Heading */}
+                <div className="text-center max-w-2xl mx-auto space-y-3">
+                  <h3 className="font-serif font-bold s-text-heading text-2xl sm:text-3xl lg:text-[34px] leading-snug">
                     And this isn't necessarily a one-time situation.
                   </h3>
+                  <div className="w-16 h-1 rounded-full bg-gradient-to-r from-[#0B4EA8] via-[#B8125E] to-[#F58B0B] mx-auto" />
+                </div>
 
-                  {/* Beat 1: Clinical Isolation */}
-                  <div className="rounded-2xl s-bg-subtle border s-border p-5 sm:p-6 space-y-3 shadow-xs">
+                {/* Row 1: Concise Case-Review Gap + Custom Image 1 */}
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+                  <div className="lg:col-span-6 rounded-2xl s-bg-subtle border s-border p-6 sm:p-7 space-y-3 shadow-xs">
                     <div className="flex items-center gap-2 text-[11px] font-display font-bold uppercase tracking-[0.14em] s-text-primary">
                       <Users className="w-3.5 h-3.5" />
                       <span>The Case-Review Gap</span>
                     </div>
-                    <p className="text-sm sm:text-base s-text-body leading-relaxed">
-                      As you continue your practice, you'll encounter different cases, new findings, and situations that require deeper knowledge.
+                    <p className="font-serif font-semibold text-lg sm:text-xl s-text-heading leading-snug">
+                      When findings feel uncertain, you want to make the right call.
                     </p>
                     <p className="text-sm sm:text-base s-text-body leading-relaxed">
-                      You want to make the right decision and give the patient the right guidance.
-                    </p>
-                    <p className="text-sm sm:text-base font-semibold s-text-heading leading-relaxed">
-                      But sometimes, you don't have an experienced person to discuss the case with.
+                      As your practice grows, new findings require deeper clarity—yet you often don't have an experienced mentor to discuss complex cases with.
                     </p>
                   </div>
 
-                  {/* Beat 2: Practice & Time Balance */}
-                  <div className="rounded-2xl s-bg-subtle border s-border p-5 sm:p-6 space-y-3 shadow-xs">
-                    <div className="flex items-center gap-2 text-[11px] font-display font-bold uppercase tracking-[0.14em] s-text-rose">
-                      <Clock className="w-3.5 h-3.5" />
-                      <span>The Busy Practice Reality</span>
+                  <div className="lg:col-span-6">
+                    <div className="rounded-[24px] p-[1.5px] bg-gradient-to-br from-blue-600/50 via-rose-500/35 to-amber-400/60 shadow-xl shadow-slate-900/10">
+                      <div className="rounded-[22.5px] overflow-hidden bg-slate-950 aspect-[4/3] relative group">
+                        <img
+                          src="/images/gap-isolated-review.jpg"
+                          alt="Radiologist carefully evaluating an unusual fetal ultrasound scan alone"
+                          className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#031330]/85 via-[#031330]/15 to-transparent" />
+                        <div className="absolute bottom-3 left-3 right-3 px-3.5 py-2.5 rounded-xl bg-[#031330]/75 backdrop-blur-xl border border-white/20 text-white text-xs flex items-center gap-2 shadow-lg">
+                          <Users className="w-3.5 h-3.5 text-amber-300 shrink-0" />
+                          <span>Complex findings need experienced clinical clarity</span>
+                        </div>
+                      </div>
                     </div>
-                    <p className="text-sm sm:text-base s-text-body leading-relaxed">
-                      And this isn't the only challenge you face.
-                    </p>
-                    <p className="text-sm sm:text-base s-text-body leading-relaxed">
-                      You also want to improve your knowledge, understand complex cases, and keep up with new developments in fetal medicine.
-                    </p>
-                    <p className="text-sm sm:text-base s-text-body leading-relaxed">
-                      But with a busy practice and family responsibilities, finding a learning schedule that works for you isn't always easy.
-                    </p>
-                  </div>
-
-                  {/* Beat 3: Pivotal Turning Point */}
-                  <div className="border-l-2 border-[#F58B0B] pl-4 sm:pl-5 space-y-2 py-1">
-                    <p className="font-serif font-bold s-text-primary text-lg sm:text-xl leading-snug">
-                      But that doesn't mean you have to put your learning on hold.
-                    </p>
-                    <p className="text-sm sm:text-base s-text-body leading-relaxed">
-                      You need a structured way to keep improving your knowledge while continuing your regular practice.
-                    </p>
                   </div>
                 </div>
 
-                {/* Right Visual & Warm Ivory Solution Spotlight */}
-                <div className="lg:col-span-5 space-y-5">
-                  <div className="rounded-[24px] p-[1.5px] bg-gradient-to-br from-blue-600/50 via-rose-500/35 to-amber-400/60 shadow-xl shadow-slate-900/10">
-                    <div className="rounded-[22.5px] overflow-hidden bg-slate-950 aspect-[4/3] relative group">
-                      <img
-                        src="/images/case-discussion-mentorship.jpg"
-                        alt="Senior mentor and colleague reviewing complex fetal ultrasound scans together"
-                        className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#031330]/85 via-[#031330]/15 to-transparent" />
-                      <div className="absolute bottom-3 left-3 right-3 px-3.5 py-2.5 rounded-xl bg-[#031330]/75 backdrop-blur-xl border border-white/20 text-white text-xs flex items-center gap-2 shadow-lg">
-                        <Users className="w-3.5 h-3.5 text-amber-300 shrink-0" />
-                        <span>Peer &amp; mentor case review when findings feel uncertain</span>
+                {/* Row 2: Custom Image 2 + Concise Practice Balance & Solution */}
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
+                  <div className="lg:col-span-6 order-2 lg:order-1">
+                    <div className="rounded-[24px] p-[1.5px] bg-gradient-to-br from-amber-400/60 via-rose-500/35 to-blue-600/50 shadow-xl shadow-slate-900/10">
+                      <div className="rounded-[22.5px] overflow-hidden bg-slate-950 aspect-[4/3] relative group">
+                        <img
+                          src="/images/busy-practice-balance.jpg"
+                          alt="Doctor studying fetal ultrasound cases flexibly around clinic and family life"
+                          className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-[#031330]/85 via-[#031330]/15 to-transparent" />
+                        <div className="absolute bottom-3 left-3 right-3 px-3.5 py-2.5 rounded-xl bg-[#031330]/75 backdrop-blur-xl border border-white/20 text-white text-xs flex items-center gap-2 shadow-lg">
+                          <Clock className="w-3.5 h-3.5 text-amber-300 shrink-0" />
+                          <span>Flexible learning around clinic &amp; family commitments</span>
+                        </div>
                       </div>
                     </div>
                   </div>
 
-                  {/* Warm Ivory & Logo-Spectrum Solution Callout */}
-                  <div className="rounded-2xl bg-gradient-to-br from-[#FFFDF7] to-[#EFF6FF] border border-amber-400/50 p-5 sm:p-6 text-sm sm:text-base leading-relaxed shadow-md space-y-2.5 relative overflow-hidden">
+                  <div className="lg:col-span-6 order-1 lg:order-2 rounded-2xl bg-gradient-to-br from-[#FFFDF7] to-[#EFF6FF] border border-amber-400/50 p-6 sm:p-7 space-y-3 shadow-md relative overflow-hidden">
                     <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#0B4EA8] via-[#B8125E] to-[#F58B0B]" />
-                    <div className="inline-flex items-center gap-1.5 text-[11px] font-display font-bold uppercase tracking-[0.14em] s-text-gold">
+                    <div className="flex items-center gap-2 text-[11px] font-display font-bold uppercase tracking-[0.14em] s-text-gold">
                       <Sparkles className="w-3.5 h-3.5" />
-                      <span>The Structured Solution</span>
+                      <span>Flexible &amp; Structured Solution</span>
                     </div>
-                    <p className="font-medium s-text-heading">
-                      A program that gives you the flexibility to learn when you have time, along with opportunities to interact, discuss cases, and get guidance from someone experienced.
+                    <p className="font-serif font-semibold text-lg sm:text-xl s-text-heading leading-snug">
+                      You don't have to put your learning on hold.
+                    </p>
+                    <p className="text-sm sm:text-base s-text-body leading-relaxed">
+                      Between a busy practice and family life, you need a flexible program to learn on your schedule—with interactive case discussions and direct mentor guidance.
                     </p>
                   </div>
                 </div>
-              </div>
 
-              {/* Mid-Page Shimmer CTA Button */}
-              <div className="relative z-10 pt-8 mt-9 border-t s-border text-center">
-                <button
-                  type="button"
-                  onClick={onOpenEnroll}
-                  className="s-btn-primary hero-shimmer-btn group w-full sm:w-auto inline-flex items-center justify-center gap-3 font-display font-bold text-sm sm:text-base lg:text-lg px-8 py-4 rounded-2xl transition-all duration-300 cursor-pointer"
-                >
-                  <span>Get the Guidance You Need to Handle Challenging Cases</span>
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform shrink-0" />
-                </button>
+                {/* Mid-Page Shimmer CTA Button */}
+                <div className="pt-6 border-t s-border text-center">
+                  <button
+                    type="button"
+                    onClick={onOpenEnroll}
+                    className="s-btn-primary hero-shimmer-btn group w-full sm:w-auto inline-flex items-center justify-center gap-3 font-display font-bold text-sm sm:text-base lg:text-lg px-8 py-4 rounded-2xl transition-all duration-300 cursor-pointer"
+                  >
+                    <span>Get the Guidance You Need to Handle Challenging Cases</span>
+                    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform shrink-0" />
+                  </button>
+                </div>
               </div>
             </div>
           </div>

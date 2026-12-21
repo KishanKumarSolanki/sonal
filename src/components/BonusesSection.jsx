@@ -90,8 +90,8 @@ export default function BonusesSection() {
                   <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between">
                     <div>
                       <div className="flex items-center justify-between gap-2 mb-4">
-                        <span className="px-3 py-1 rounded-lg bg-gradient-to-r from-blue-50 to-amber-50 border border-blue-200/80 text-[#061E47] font-display font-extrabold text-xs tracking-wider">
-                          BONUS #{bonus.number}
+                        <span className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-[#FF9500] via-[#F57C00] to-[#E05E00] border border-amber-300/60 text-white font-display font-extrabold text-xs tracking-wider shadow-md shadow-amber-500/25">
+                          BONUS {bonus.number}
                         </span>
                         {bonus.isFeatured ? (
                           <Crown className="w-4 h-4 text-rose-600" />
