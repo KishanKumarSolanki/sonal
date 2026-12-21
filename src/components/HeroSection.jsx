@@ -69,7 +69,7 @@ export default function HeroSection({ onOpenEnroll }) {
           {/* Left 50%: Text Left-Aligned on Desktop, Centered on Mobile */}
           <div className="space-y-6 text-center lg:text-left">
             {/* Audience Pill Badge */}
-            <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/90 border border-amber-300/75 backdrop-blur-md shadow-sm">
+            <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/90 border border-[#0B4EA8]/55 backdrop-blur-md shadow-sm">
               <span className="relative flex h-2.5 w-2.5">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#0B4EA8] opacity-75" />
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#0B4EA8]" />

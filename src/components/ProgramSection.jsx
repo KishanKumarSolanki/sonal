@@ -94,23 +94,31 @@ export default function ProgramSection() {
                 return (
                   <div key={pillar.id} className="luxury-card rounded-2xl p-6 relative overflow-hidden group">
                     <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-blue-600/40 via-rose-500/45 to-amber-500/45" />
-                    <div className="flex items-center justify-between mb-5">
-                      <div className={`p-[1.5px] rounded-2xl ${pillar.rimClass} transition-transform duration-300 group-hover:scale-105`}>
-                        <div
-                          className={`w-12 h-12 rounded-[14.5px] ${pillar.accentClass} flex items-center justify-center relative overflow-hidden`}
-                        >
-                          <div className="absolute inset-0 bg-gradient-to-b from-white/25 via-transparent to-transparent pointer-events-none" />
-                          <Icon className="w-5 h-5 relative z-10" strokeWidth={1.9} />
+
+                    {/* Oversized Full-Card Watermark Numeral */}
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-y-0 right-3 flex items-center justify-end font-serif font-bold text-[125px] sm:text-[150px] leading-none tracking-tighter s-text-heading opacity-[0.06] group-hover:opacity-[0.10] transition-opacity duration-300 select-none"
+                    >
+                      0{idx + 1}
+                    </span>
+
+                    <div className="relative z-10">
+                      <div className="mb-5 inline-flex">
+                        <div className={`p-[1.5px] rounded-2xl ${pillar.rimClass} transition-transform duration-300 group-hover:scale-105`}>
+                          <div
+                            className={`w-12 h-12 rounded-[14.5px] ${pillar.accentClass} flex items-center justify-center relative overflow-hidden`}
+                          >
+                            <div className="absolute inset-0 bg-gradient-to-b from-white/25 via-transparent to-transparent pointer-events-none" />
+                            <Icon className="w-5 h-5 relative z-10" strokeWidth={1.9} />
+                          </div>
                         </div>
                       </div>
-                      <span className="font-serif font-bold text-sm tracking-widest s-text-muted/55">
-                        0{idx + 1}
-                      </span>
+                      <h4 className="font-display font-bold text-base sm:text-lg s-text-heading mb-2">
+                        {pillar.title}
+                      </h4>
+                      <p className="text-sm s-text-muted leading-relaxed">{pillar.description}</p>
                     </div>
-                    <h4 className="font-display font-bold text-base sm:text-lg s-text-heading mb-2">
-                      {pillar.title}
-                    </h4>
-                    <p className="text-sm s-text-muted leading-relaxed">{pillar.description}</p>
                   </div>
                 );
               })}

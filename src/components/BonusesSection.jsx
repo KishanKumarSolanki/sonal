@@ -1,4 +1,4 @@
-import { Crown, Gift, Star } from 'lucide-react';
+import { Gift } from 'lucide-react';
 import { SPECIAL_BONUSES } from '../data/programContent';
 import Reveal from './Reveal';
 
@@ -29,6 +29,104 @@ const BONUS_VISUALS = {
     label: 'Featured Mentorship Bonus',
   },
 };
+
+function ThreeDStarIcon({ id }) {
+  return (
+    <div className="icon-3d-stage relative inline-flex flex-col items-center justify-center w-9 h-9 shrink-0">
+      <svg
+        viewBox="0 0 40 40"
+        className="icon-3d-float w-8 h-8 drop-shadow-[0_5px_6px_rgba(217,119,6,0.35)]"
+        aria-hidden="true"
+      >
+        <defs>
+          <linearGradient id={`${id}-star-light`} x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#FFF7CC" />
+            <stop offset="55%" stopColor="#FFB82E" />
+            <stop offset="100%" stopColor="#F58B0B" />
+          </linearGradient>
+          <linearGradient id={`${id}-star-mid`} x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#FFA71A" />
+            <stop offset="100%" stopColor="#D96506" />
+          </linearGradient>
+          <linearGradient id={`${id}-star-dark`} x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#D96506" />
+            <stop offset="100%" stopColor="#9A3E00" />
+          </linearGradient>
+        </defs>
+        {/* Sculpted 3D Beveled Star Facets */}
+        <polygon points="20,3 20,21 14.8,14.5" fill={`url(#${id}-star-light)`} />
+        <polygon points="20,3 25.2,14.5 20,21" fill={`url(#${id}-star-mid)`} />
+        <polygon points="25.2,14.5 37,16.2 20,21" fill={`url(#${id}-star-light)`} />
+        <polygon points="37,16.2 28.4,24.4 20,21" fill={`url(#${id}-star-dark)`} />
+        <polygon points="28.4,24.4 30.5,36 20,21" fill={`url(#${id}-star-mid)`} />
+        <polygon points="30.5,36 20,30.5 20,21" fill={`url(#${id}-star-dark)`} />
+        <polygon points="20,30.5 9.5,36 20,21" fill={`url(#${id}-star-mid)`} />
+        <polygon points="9.5,36 11.6,24.4 20,21" fill={`url(#${id}-star-dark)`} />
+        <polygon points="11.6,24.4 3,16.2 20,21" fill={`url(#${id}-star-mid)`} />
+        <polygon points="3,16.2 14.8,14.5 20,21" fill={`url(#${id}-star-light)`} />
+        {/* Specular Edge Highlight */}
+        <polyline
+          points="14.8,14.5 20,3 25.2,14.5"
+          fill="none"
+          stroke="#FFFBE6"
+          strokeWidth="0.9"
+          strokeLinecap="round"
+        />
+      </svg>
+      <span className="icon-3d-shadow block w-5 h-1 rounded-full bg-amber-900/35 blur-[1.5px] -mt-0.5" />
+    </div>
+  );
+}
+
+function ThreeDCrownIcon({ id }) {
+  return (
+    <div className="icon-3d-stage relative inline-flex flex-col items-center justify-center w-9 h-9 shrink-0">
+      <svg
+        viewBox="0 0 40 40"
+        className="icon-3d-float w-8 h-8 drop-shadow-[0_6px_7px_rgba(184,18,94,0.32)]"
+        aria-hidden="true"
+      >
+        <defs>
+          <linearGradient id={`${id}-crown-front`} x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#FFE8A3" />
+            <stop offset="45%" stopColor="#FF9E1B" />
+            <stop offset="100%" stopColor="#D96506" />
+          </linearGradient>
+          <linearGradient id={`${id}-crown-back`} x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stopColor="#B8125E" />
+            <stop offset="100%" stopColor="#6D083B" />
+          </linearGradient>
+          <linearGradient id={`${id}-crown-band`} x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stopColor="#D96506" />
+            <stop offset="45%" stopColor="#FFD26A" />
+            <stop offset="100%" stopColor="#B85000" />
+          </linearGradient>
+        </defs>
+        {/* 3D Inner Velvet Back Rim */}
+        <path
+          d="M6 27 L4.5 13 L13.5 19.5 L20 9 L26.5 19.5 L35.5 13 L34 27 Z"
+          fill={`url(#${id}-crown-back)`}
+        />
+        {/* 3D Sculpted Gold Front Peaks */}
+        <path
+          d="M6 28 L4 12 L13.5 21 L20 9 L26.5 21 L36 12 L34 28 Z"
+          fill={`url(#${id}-crown-front)`}
+        />
+        {/* Facet Shading on Left/Right Crown Wings */}
+        <polygon points="20,9 26.5,21 34,28 20,28" fill="#E06D06" opacity="0.32" />
+        {/* 3D Curved Base Band */}
+        <rect x="6" y="27.5" width="28" height="5.5" rx="2.75" fill={`url(#${id}-crown-band)`} />
+        <line x1="8" y1="29" x2="32" y2="29" stroke="#FFF3C4" strokeWidth="0.9" strokeLinecap="round" />
+        {/* Ruby-Magenta 3D Jewel Spheres */}
+        <circle cx="4" cy="11.5" r="2.1" fill="#E11D74" stroke="#FFE8A3" strokeWidth="0.7" />
+        <circle cx="20" cy="8.5" r="2.5" fill="#E11D74" stroke="#FFF7CC" strokeWidth="0.8" />
+        <circle cx="36" cy="11.5" r="2.1" fill="#E11D74" stroke="#FFE8A3" strokeWidth="0.7" />
+        <circle cx="20" cy="21.5" r="2.2" fill="#0B4EA8" stroke="#FFE8A3" strokeWidth="0.7" />
+      </svg>
+      <span className="icon-3d-shadow block w-6 h-1 rounded-full bg-rose-950/35 blur-[1.5px] -mt-0.5" />
+    </div>
+  );
+}
 
 export default function BonusesSection() {
   return (
@@ -94,9 +192,9 @@ export default function BonusesSection() {
                           BONUS {bonus.number}
                         </span>
                         {bonus.isFeatured ? (
-                          <Crown className="w-4 h-4 text-rose-600" />
+                          <ThreeDCrownIcon id={`b${bonus.number}`} />
                         ) : (
-                          <Star className="w-4 h-4 text-amber-500 fill-amber-400/25" />
+                          <ThreeDStarIcon id={`b${bonus.number}`} />
                         )}
                       </div>
                       <h3 className="font-display font-bold text-lg s-text-heading mb-3">

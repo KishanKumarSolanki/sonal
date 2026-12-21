@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import {
   Ban,
   CheckCircle2,
@@ -11,6 +12,30 @@ import { ELIGIBILITY_DATA } from '../data/programContent';
 import Reveal from './Reveal';
 
 export default function EligibilitySection() {
+  const [tick, setTick] = useState(0);
+  const [pausedCard, setPausedCard] = useState(null);
+
+  useEffect(() => {
+    const prefersReducedMotion =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (prefersReducedMotion) return undefined;
+
+    const timer = window.setInterval(() => {
+      setTick((prev) => prev + 1);
+    }, 1350);
+
+    return () => window.clearInterval(timer);
+  }, []);
+
+  const activeEligible = pausedCard === 'eligible' ? -1 : tick % ELIGIBILITY_DATA.eligible.length;
+  const activeNotEligible =
+    pausedCard === 'notEligible' ? -1 : tick % ELIGIBILITY_DATA.notEligible.length;
+  const activeGoodFit = pausedCard === 'goodFit' ? -1 : tick % ELIGIBILITY_DATA.goodFit.length;
+  const activeNotGoodFit =
+    pausedCard === 'notGoodFit' ? -1 : tick % ELIGIBILITY_DATA.notGoodFit.length;
+
   return (
     <section
       id="eligibility"
@@ -44,7 +69,11 @@ export default function EligibilitySection() {
         {/* Row 1: Who Are Eligible (Left) vs Not Eligible (Right) */}
         <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {/* Card 1: Who Are Eligible */}
-          <div className="lg:col-span-7 rounded-[28px] p-[1.5px] bg-gradient-to-br from-blue-600/60 via-blue-400/35 to-amber-400/55 shadow-xl shadow-slate-900/8">
+          <div
+            onMouseEnter={() => setPausedCard('eligible')}
+            onMouseLeave={() => setPausedCard(null)}
+            className="lg:col-span-7 rounded-[28px] p-[1.5px] bg-gradient-to-br from-blue-600/60 via-blue-400/35 to-amber-400/55 shadow-xl shadow-slate-900/8"
+          >
             <div className="h-full rounded-[26.5px] s-bg-card p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden">
               <div className="space-y-6">
                 <div className="flex items-center justify-between gap-3 pb-4 border-b s-border">
@@ -66,26 +95,43 @@ export default function EligibilitySection() {
                 </div>
 
                 <ul className="space-y-3.5">
-                  {ELIGIBILITY_DATA.eligible.map((item, idx) => (
-                    <li
-                      key={item}
-                      className="flex items-start gap-3.5 p-3.5 rounded-2xl s-bg-subtle border s-border"
-                    >
-                      <span className="w-6 h-6 rounded-full bg-blue-600/12 s-text-primary font-display font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
-                        {idx + 1}
-                      </span>
-                      <span className="text-sm sm:text-[15px] s-text-heading font-medium leading-relaxed">
-                        {item}
-                      </span>
-                    </li>
-                  ))}
+                  {ELIGIBILITY_DATA.eligible.map((item, idx) => {
+                    const isActive = activeEligible === idx;
+                    return (
+                      <li
+                        key={item}
+                        className={`group flex items-start gap-3.5 p-3.5 rounded-2xl border transition-all duration-500 ease-out cursor-default hover:-translate-y-0.5 hover:bg-white hover:border-blue-400/75 hover:shadow-lg hover:shadow-blue-700/15 ${
+                          isActive
+                            ? '-translate-y-0.5 bg-white border-blue-400/75 shadow-lg shadow-blue-700/15'
+                            : 's-bg-subtle s-border'
+                        }`}
+                      >
+                        <span
+                          className={`w-6 h-6 rounded-full font-display font-bold text-xs flex items-center justify-center shrink-0 mt-0.5 transition-colors duration-500 group-hover:bg-[#0B4EA8] group-hover:text-white ${
+                            isActive
+                              ? 'bg-[#0B4EA8] text-white'
+                              : 'bg-blue-600/12 s-text-primary'
+                          }`}
+                        >
+                          {idx + 1}
+                        </span>
+                        <span className="text-sm sm:text-[15px] s-text-heading font-medium leading-relaxed">
+                          {item}
+                        </span>
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
             </div>
           </div>
 
           {/* Card 2: Not Eligible */}
-          <div className="lg:col-span-5 rounded-[28px] border border-rose-200/85 bg-gradient-to-b from-[#FFF9FB] to-white p-6 sm:p-8 shadow-xl shadow-slate-900/6 flex flex-col justify-between">
+          <div
+            onMouseEnter={() => setPausedCard('notEligible')}
+            onMouseLeave={() => setPausedCard(null)}
+            className="lg:col-span-5 rounded-[28px] border border-rose-200/85 bg-gradient-to-b from-[#FFF9FB] to-white p-6 sm:p-8 shadow-xl shadow-slate-900/6 flex flex-col justify-between"
+          >
             <div className="space-y-6">
               <div className="flex items-center gap-3.5 pb-4 border-b border-rose-200/60">
                 <div className="p-[1.5px] rounded-2xl bg-gradient-to-br from-rose-400/80 to-amber-400/50 shadow-md shadow-rose-700/15 shrink-0">
@@ -104,17 +150,24 @@ export default function EligibilitySection() {
               </div>
 
               <ul className="space-y-3.5">
-                {ELIGIBILITY_DATA.notEligible.map((item) => (
-                  <li
-                    key={item}
-                    className="flex items-start gap-3 p-3.5 rounded-2xl bg-white border border-rose-100 shadow-xs"
-                  >
-                    <XCircle className="w-5 h-5 s-text-rose shrink-0 mt-0.5" />
-                    <span className="text-sm sm:text-[15px] s-text-body leading-relaxed">
-                      {item}
-                    </span>
-                  </li>
-                ))}
+                {ELIGIBILITY_DATA.notEligible.map((item, idx) => {
+                  const isActive = activeNotEligible === idx;
+                  return (
+                    <li
+                      key={item}
+                      className={`flex items-start gap-3 p-3.5 rounded-2xl bg-white border transition-all duration-500 ease-out cursor-default hover:-translate-y-0.5 hover:border-rose-300 hover:shadow-lg hover:shadow-rose-700/15 ${
+                        isActive
+                          ? '-translate-y-0.5 border-rose-300 shadow-lg shadow-rose-700/15'
+                          : 'border-rose-100 shadow-xs'
+                      }`}
+                    >
+                      <XCircle className="w-5 h-5 s-text-rose shrink-0 mt-0.5" />
+                      <span className="text-sm sm:text-[15px] s-text-body leading-relaxed">
+                        {item}
+                      </span>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
 
@@ -130,7 +183,11 @@ export default function EligibilitySection() {
         {/* Row 2: Good Fit (Left) vs Not a Good Fit (Right) */}
         <Reveal className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {/* Card 3: Good Fit */}
-          <div className="lg:col-span-7 rounded-[28px] p-[1.5px] bg-gradient-to-br from-amber-400/70 via-rose-500/35 to-blue-600/50 shadow-xl shadow-slate-900/8">
+          <div
+            onMouseEnter={() => setPausedCard('goodFit')}
+            onMouseLeave={() => setPausedCard(null)}
+            className="lg:col-span-7 rounded-[28px] p-[1.5px] bg-gradient-to-br from-amber-400/70 via-rose-500/35 to-blue-600/50 shadow-xl shadow-slate-900/8"
+          >
             <div className="h-full rounded-[26.5px] s-bg-card p-6 sm:p-8 space-y-6">
               <div className="flex items-center gap-3.5 pb-4 border-b s-border">
                 <div className="p-[1.5px] rounded-2xl bg-gradient-to-br from-amber-300 to-rose-400/60 shadow-md shadow-amber-500/20 shrink-0">
@@ -151,18 +208,27 @@ export default function EligibilitySection() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {ELIGIBILITY_DATA.goodFit.map((item, idx) => {
                   const isLast = idx === ELIGIBILITY_DATA.goodFit.length - 1;
+                  const isActive = activeGoodFit === idx;
                   return (
                     <div
                       key={item}
-                      className={`flex items-start gap-2.5 p-3.5 rounded-2xl border transition-colors ${
+                      className={`flex items-start gap-2.5 p-3.5 rounded-2xl border transition-all duration-500 ease-out cursor-default hover:-translate-y-0.5 hover:shadow-lg hover:shadow-amber-500/18 ${
                         isLast
-                          ? 'sm:col-span-2 bg-gradient-to-r from-[#FFFDF7] to-[#EFF6FF] border-amber-300/70 shadow-xs'
-                          : 's-bg-subtle s-border'
+                          ? `sm:col-span-2 bg-gradient-to-r from-[#FFFDF7] to-[#EFF6FF] hover:border-amber-400 ${
+                              isActive
+                                ? '-translate-y-0.5 border-amber-400 shadow-lg shadow-amber-500/20'
+                                : 'border-amber-300/70 shadow-xs'
+                            }`
+                          : `hover:bg-white hover:border-amber-400/75 ${
+                              isActive
+                                ? '-translate-y-0.5 bg-white border-amber-400/75 shadow-lg shadow-amber-500/18'
+                                : 's-bg-subtle s-border'
+                            }`
                       }`}
                     >
                       <CheckCircle2
                         className={`w-4 h-4 shrink-0 mt-0.5 ${
-                          isLast ? 's-text-gold' : 's-text-primary'
+                          isLast || isActive ? 's-text-gold' : 's-text-primary'
                         }`}
                       />
                       <span
@@ -180,7 +246,11 @@ export default function EligibilitySection() {
           </div>
 
           {/* Card 4: Not a Good Fit */}
-          <div className="lg:col-span-5 rounded-[28px] border s-border bg-gradient-to-b from-[#FAFBFD] to-white p-6 sm:p-8 shadow-xl shadow-slate-900/6 flex flex-col justify-between">
+          <div
+            onMouseEnter={() => setPausedCard('notGoodFit')}
+            onMouseLeave={() => setPausedCard(null)}
+            className="lg:col-span-5 rounded-[28px] border s-border bg-gradient-to-b from-[#FAFBFD] to-white p-6 sm:p-8 shadow-xl shadow-slate-900/6 flex flex-col justify-between"
+          >
             <div className="space-y-6">
               <div className="flex items-center gap-3.5 pb-4 border-b s-border">
                 <div className="p-[1.5px] rounded-2xl bg-gradient-to-br from-slate-300 to-rose-300/70 shadow-sm shrink-0">
@@ -199,15 +269,22 @@ export default function EligibilitySection() {
               </div>
 
               <ul className="space-y-3">
-                {ELIGIBILITY_DATA.notGoodFit.map((item) => (
-                  <li
-                    key={item}
-                    className="flex items-start gap-3 p-3.5 rounded-2xl bg-white border s-border shadow-xs"
-                  >
-                    <XCircle className="w-4 h-4 s-text-rose shrink-0 mt-1" />
-                    <span className="text-sm s-text-body leading-relaxed">{item}</span>
-                  </li>
-                ))}
+                {ELIGIBILITY_DATA.notGoodFit.map((item, idx) => {
+                  const isActive = activeNotGoodFit === idx;
+                  return (
+                    <li
+                      key={item}
+                      className={`flex items-start gap-3 p-3.5 rounded-2xl bg-white border transition-all duration-500 ease-out cursor-default hover:-translate-y-0.5 hover:border-rose-300/80 hover:shadow-lg hover:shadow-slate-900/12 ${
+                        isActive
+                          ? '-translate-y-0.5 border-rose-300/80 shadow-lg shadow-slate-900/12'
+                          : 's-border shadow-xs'
+                      }`}
+                    >
+                      <XCircle className="w-4 h-4 s-text-rose shrink-0 mt-1" />
+                      <span className="text-sm s-text-body leading-relaxed">{item}</span>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           </div>

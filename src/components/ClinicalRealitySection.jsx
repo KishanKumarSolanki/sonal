@@ -2,10 +2,7 @@ import {
   Activity,
   ArrowRight,
   Clock,
-  MessagesSquare,
-  Microscope,
   Quote,
-  ShieldAlert,
   Sparkles,
   Stethoscope,
   Users,
@@ -13,18 +10,95 @@ import {
 import { CLINICAL_QUESTIONS } from '../data/programContent';
 import Reveal from './Reveal';
 
+function AbnormalFindingIcon({ className = 'w-6 h-6' }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+      <path
+        d="M4 8V6a2 2 0 0 1 2-2h3M15 4h3a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-3M9 20H6a2 2 0 0 1-2-2v-2"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M4.5 12h3l1.8-3.4 2.6 6.8 2.1-4.2 1.3.8h4.2"
+        stroke="currentColor"
+        strokeWidth="1.85"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx="18.5" cy="5.5" r="2.2" fill="#FDE68A" stroke="currentColor" strokeWidth="1.3" />
+    </svg>
+  );
+}
+
+function MissedDetailIcon({ className = 'w-6 h-6' }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" strokeWidth="1.85" />
+      <path
+        d="M15.4 15.4 20 20"
+        stroke="currentColor"
+        strokeWidth="2.1"
+        strokeLinecap="round"
+      />
+      <path
+        d="M7.5 10.5c1.1-1.7 4.9-1.7 6 0-1.1 1.7-4.9 1.7-6 0Z"
+        stroke="#93C5FD"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx="10.5" cy="10.5" r="1.15" fill="currentColor" />
+    </svg>
+  );
+}
+
+function SecondOpinionIcon({ className = 'w-6 h-6' }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+      <circle cx="8" cy="8.5" r="2.7" stroke="currentColor" strokeWidth="1.8" />
+      <path
+        d="M3.5 18.5c0-2.5 2-4.2 4.5-4.2s4.5 1.7 4.5 4.2"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+      />
+      <circle cx="16.2" cy="8.8" r="2.4" stroke="#FDE68A" strokeWidth="1.75" />
+      <path
+        d="M14.2 14.5c2.7.2 4.8 1.8 5.3 4"
+        stroke="#FDE68A"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+      />
+      <path
+        d="M11 4.8c1.2-.9 2.8-.9 4 0"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+
 const QUESTION_ICONS = {
   amber: {
-    Icon: ShieldAlert,
-    boxClass: 'bg-gradient-to-br from-amber-500/20 to-orange-400/10 text-amber-600 ring-1 ring-amber-400/40 shadow-xs',
+    Icon: AbnormalFindingIcon,
+    rimClass:
+      'bg-gradient-to-br from-amber-200 via-orange-400 to-rose-400/60 shadow-lg shadow-amber-500/25',
+    boxClass: 'bg-gradient-to-br from-[#FF9500] via-[#F57C00] to-[#D95800] text-white',
   },
   teal: {
-    Icon: Microscope,
-    boxClass: 'bg-gradient-to-br from-blue-600/15 to-blue-500/10 s-text-primary ring-1 ring-blue-600/30 shadow-xs',
+    Icon: MissedDetailIcon,
+    rimClass:
+      'bg-gradient-to-br from-blue-300 via-blue-600/55 to-amber-300/60 shadow-lg shadow-blue-700/25',
+    boxClass: 'bg-gradient-to-br from-[#0D56BA] to-[#062B66] text-white',
   },
   indigo: {
-    Icon: MessagesSquare,
-    boxClass: 'bg-gradient-to-br from-rose-600/15 to-pink-500/10 s-text-rose ring-1 ring-rose-500/30 shadow-xs',
+    Icon: SecondOpinionIcon,
+    rimClass:
+      'bg-gradient-to-br from-rose-300 via-rose-500/60 to-amber-300/60 shadow-lg shadow-rose-700/25',
+    boxClass: 'bg-gradient-to-br from-[#C91868] to-[#7D0A48] text-white',
   },
 };
 
@@ -132,12 +206,12 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
 
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3.5 sm:gap-6">
             {CLINICAL_QUESTIONS.map((item, idx) => {
-              const { Icon, boxClass } = QUESTION_ICONS[item.accent];
+              const { Icon, rimClass, boxClass } = QUESTION_ICONS[item.accent];
               const isThird = idx === 2;
               return (
                 <div
                   key={item.id}
-                  className={`luxury-card rounded-2xl p-4 sm:p-7 relative overflow-hidden text-center flex flex-col items-center justify-center ${
+                  className={`luxury-card group rounded-2xl p-5 sm:p-7 relative overflow-hidden text-center flex flex-col items-center justify-center ${
                     isThird ? 'col-span-2 md:col-span-1' : ''
                   }`}
                 >
@@ -146,9 +220,14 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
                     0{idx + 1}
                   </span>
                   <div
-                    className={`w-11 h-11 sm:w-12 sm:h-12 rounded-2xl ${boxClass} flex items-center justify-center mx-auto mb-3.5 sm:mb-4`}
+                    className={`p-[1.5px] rounded-2xl ${rimClass} mx-auto mb-4 transition-all duration-300 group-hover:scale-105 group-hover:-translate-y-0.5`}
                   >
-                    <Icon className="w-5 h-5" />
+                    <div
+                      className={`w-12 h-12 sm:w-14 sm:h-14 rounded-[14.5px] ${boxClass} flex items-center justify-center relative overflow-hidden`}
+                    >
+                      <div className="absolute inset-0 bg-gradient-to-b from-white/25 via-transparent to-transparent pointer-events-none" />
+                      <Icon className="w-6 h-6 sm:w-7 sm:h-7 relative z-10" />
+                    </div>
                   </div>
                   <p className="font-display font-bold text-sm sm:text-lg s-text-heading leading-snug text-center">
                     {item.question}

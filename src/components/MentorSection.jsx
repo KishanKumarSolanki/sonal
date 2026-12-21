@@ -20,6 +20,14 @@ const MENTOR_CREDENTIALS = [
   },
 ];
 
+function Highlight({ children }) {
+  return (
+    <span className="font-semibold text-[#061E47] bg-[#FF8C00]/12 px-1 py-0.5 rounded underline decoration-[#F57200] decoration-2 underline-offset-4">
+      {children}
+    </span>
+  );
+}
+
 export default function MentorSection() {
   const [imgError, setImgError] = useState(false);
 
@@ -105,31 +113,36 @@ export default function MentorSection() {
                     <div className="absolute top-0 bottom-0 left-0 w-1 bg-gradient-to-b from-[#0B4EA8] via-[#B8125E] to-[#F58B0B]" />
                     <div className="pl-3 sm:pl-4 space-y-4 text-sm sm:text-[15.5px] s-text-body leading-relaxed">
                       <p className="font-medium s-text-heading">
-                        I'm Dr. Sonal Gupta, a Fetal Medicine Specialist. I trained directly under{' '}
-                        <span className="font-semibold s-text-primary">Prof. Kypros Nicolaides</span>, the
+                        I'm Dr. Sonal Gupta, a <Highlight>Fetal Medicine Specialist</Highlight>. I trained directly under{' '}
+                        <Highlight>Prof. Kypros Nicolaides</Highlight>, the
                         physician behind the standard the world now scans by. I carried that training home to
-                        Gondia, where I am the first and only specialist offering advanced invasive fetal
-                        procedures.
+                        Gondia, where I am the{' '}
+                        <Highlight>first and only specialist offering advanced invasive fetal procedures</Highlight>.
                       </p>
 
                       <p>
-                        Twenty-five years at the scan table have taught me something no textbook can: the
-                        finest fetal medicine is practised patiently, with careful hands and a steady heart. It
+                        <Highlight>Twenty-five years at the scan table</Highlight> have taught me something no textbook can: the
+                        finest fetal medicine is{' '}
+                        <Highlight>practised patiently, with careful hands and a steady heart</Highlight>. It
                         should not belong only to the great cities. The doctors who first meet a family in a
-                        difficult moment often work far from the metros, and they deserve the same depth of
-                        training.
+                        difficult moment often work far from the metros, and{' '}
+                        <Highlight>they deserve the same depth of training</Highlight>.
                       </p>
 
                       <p>
-                        This mentorship is my answer to that. It is a quiet, unhurried space for doctors who
-                        wish to deepen their craft, and to learn from a clinician who built this practice from
-                        the ground up.
+                        This mentorship is my answer to that. It is a{' '}
+                        <Highlight>quiet, unhurried space for doctors</Highlight> who
+                        wish to deepen their craft, and to learn from a clinician who{' '}
+                        <Highlight>built this practice from the ground up</Highlight>.
                       </p>
 
                       <div className="pt-2 border-t s-border flex items-start gap-2.5">
                         <Quote className="w-4 h-4 s-text-gold shrink-0 mt-1" />
                         <p className="font-serif italic font-semibold text-base sm:text-[17px] s-text-heading leading-snug">
-                          If you are ready to go further in fetal medicine, I would be honoured to guide you.
+                          If you are ready to go further in fetal medicine, I would be{' '}
+                          <span className="underline decoration-[#F57200] decoration-2 underline-offset-4 bg-[#FF8C00]/12 px-1 rounded">
+                            honoured to guide you
+                          </span>.
                         </p>
                       </div>
                     </div>
