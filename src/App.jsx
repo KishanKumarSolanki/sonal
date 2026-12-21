@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import BonusesSection from './components/BonusesSection';
 import ClinicalRealitySection from './components/ClinicalRealitySection';
-import EligibilityBar from './components/EligibilityBar';
+// import EligibilityBar from './components/EligibilityBar';
+import EligibilitySection from './components/EligibilitySection';
 import EnrollModal from './components/EnrollModal';
 import Footer from './components/Footer';
 import GuaranteeSection from './components/GuaranteeSection';
@@ -13,7 +14,7 @@ import { MEDICAL_PALETTES, applyPaletteVars } from './data/palettes';
 function SectionDivider() {
   return (
     <hr
-      className="mt-[5px] border-0 h-[1.5px] w-full bg-gradient-to-r from-slate-200/75 via-amber-400/65 to-slate-200/75"
+      className="mt-[5px] border-0 h-[1.5px] w-full bg-gradient-to-r from-blue-600/20 via-rose-500/45 to-amber-500/35"
       aria-hidden="true"
     />
   );
@@ -31,7 +32,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <EligibilityBar />
+      {/* <EligibilityBar /> */}
 
       <main className="flex-1">
         <HeroSection onOpenEnroll={openEnrollModal} />
@@ -47,6 +48,9 @@ export default function App() {
         <SectionDivider />
 
         <MentorSection />
+        <SectionDivider />
+
+        <EligibilitySection />
         <SectionDivider />
 
         <GuaranteeSection onOpenEnroll={openEnrollModal} />

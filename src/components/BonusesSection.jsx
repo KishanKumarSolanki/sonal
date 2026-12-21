@@ -38,24 +38,24 @@ export default function BonusesSection() {
     >
       {/* Subtle Light-Theme Ambient Glows */}
       <div className="absolute -top-24 left-[-6%] w-80 h-80 rounded-full bg-amber-400/10 blur-3xl pointer-events-none" />
-      <div className="absolute -bottom-24 right-[-6%] w-80 h-80 rounded-full bg-teal-500/8 blur-3xl pointer-events-none" />
+      <div className="absolute -bottom-24 right-[-6%] w-80 h-80 rounded-full bg-blue-600/8 blur-3xl pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
         <Reveal className="text-center max-w-3xl mx-auto mb-12 sm:mb-16 space-y-4">
           <div className="flex items-center justify-center gap-3">
-            <div className="h-px w-10 bg-gradient-to-r from-transparent to-amber-400/60" />
+            <div className="h-px w-10 bg-gradient-to-r from-transparent to-blue-600/55" />
             <span className="s-badge inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-display font-bold uppercase tracking-wider">
               <Gift className="w-3.5 h-3.5" />
               Included With Your Enrollment
             </span>
-            <div className="h-px w-10 bg-gradient-to-l from-transparent to-amber-400/60" />
+            <div className="h-px w-10 bg-gradient-to-l from-transparent to-amber-500/60" />
           </div>
 
           <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-[42px] s-text-heading leading-tight">
             You'll Also Get 5 Special Bonuses When You Join the Program
           </h2>
-          <div className="w-16 h-1 rounded-full bg-gradient-to-r from-amber-400 to-teal-500 mx-auto" />
+          <div className="w-20 h-1 rounded-full bg-gradient-to-r from-[#0B4EA8] via-[#B8125E] to-[#F58B0B] mx-auto" />
         </Reveal>
 
         {/* Balanced 3 + 2 Light Luxury Gold-Trimmed Bonus Cards */}
@@ -90,11 +90,11 @@ export default function BonusesSection() {
                   <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between">
                     <div>
                       <div className="flex items-center justify-between gap-2 mb-4">
-                        <span className="px-3 py-1 rounded-lg bg-amber-50 border border-amber-300/70 text-amber-800 font-display font-extrabold text-xs tracking-wider">
+                        <span className="px-3 py-1 rounded-lg bg-gradient-to-r from-blue-50 to-amber-50 border border-blue-200/80 text-[#061E47] font-display font-extrabold text-xs tracking-wider">
                           BONUS #{bonus.number}
                         </span>
                         {bonus.isFeatured ? (
-                          <Crown className="w-4 h-4 text-amber-500" />
+                          <Crown className="w-4 h-4 text-rose-600" />
                         ) : (
                           <Star className="w-4 h-4 text-amber-500 fill-amber-400/25" />
                         )}

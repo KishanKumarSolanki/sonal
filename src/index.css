@@ -6,28 +6,29 @@
   --font-serif: 'Playfair Display', Georgia, serif;
 }
 
-/* ==================== SEMANTIC DESIGN TOKENS (DEFAULT: IMPERIAL NAVY, CLINICAL TEAL & CHAMPAGNE GOLD) ==================== */
+/* ==================== SEMANTIC DESIGN TOKENS (DEFAULT: SHRI SAI COBALT BLUE, SAFFRON GOLD & MATERNAL MAGENTA) ==================== */
 :root {
-  --bg-page: #F8FAFC;
+  --bg-page: #F8FAFD;
   --bg-section: #FFFFFF;
   --bg-card: #FFFFFF;
-  --bg-card-subtle: #F1F5F9;
-  --bg-dark: #061021;
-  --bg-dark-elevated: #0B1D3A;
-  --hero-bg: linear-gradient(135deg, #061021 0%, #0B1D3A 55%, #132A52 100%);
-  --accent-primary: #0D9488;
-  --accent-primary-dark: #0F766E;
-  --accent-gold: #C9A227;
-  --accent-gold-light: #F3E5AB;
-  --cta-bg: #0D9488;
-  --cta-hover: #0F766E;
+  --bg-card-subtle: #F3F6FB;
+  --bg-dark: #031330;
+  --bg-dark-elevated: #062456;
+  --hero-bg: linear-gradient(135deg, #031330 0%, #062863 52%, #2B0A3D 100%);
+  --accent-primary: #0B4EA8;
+  --accent-primary-dark: #073A82;
+  --accent-gold: #F58B0B;
+  --accent-gold-light: #FDE68A;
+  --accent-rose: #B8125E;
+  --cta-bg: #0D56BA;
+  --cta-hover: #083E8C;
   --cta-text: #FFFFFF;
-  --text-heading: #0B1D3A;
+  --text-heading: #061E47;
   --text-body: #334155;
   --text-muted: #64748B;
-  --border-color: #E2E8F0;
-  --badge-bg: #F0FDFA;
-  --badge-text: #0F766E;
+  --border-color: #E2E8F2;
+  --badge-bg: #EFF6FF;
+  --badge-text: #073A82;
 }
 
 body {
@@ -40,8 +41,8 @@ body {
 }
 
 ::selection {
-  color: #061021;
-  background: #e7ce7c;
+  color: #FFFFFF;
+  background: #0B4EA8;
 }
 
 .brand-monogram {
@@ -82,6 +83,7 @@ body {
 .s-text-muted { color: var(--text-muted); }
 .s-text-primary { color: var(--accent-primary); }
 .s-text-gold { color: var(--accent-gold); }
+.s-text-rose { color: var(--accent-rose); }
 .s-border { border-color: var(--border-color); }
 
 .s-badge {
@@ -107,16 +109,16 @@ body {
 }
 
 .s-btn-gold {
-  background: linear-gradient(135deg, #F0D47A 0%, var(--accent-gold) 48%, #AE8817 100%);
-  color: #061021;
-  box-shadow: 0 16px 36px -8px rgba(201, 162, 39, 0.48),
-              inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  background: linear-gradient(135deg, #FFB82E 0%, var(--accent-gold) 50%, #D96506 100%);
+  color: #041533;
+  box-shadow: 0 16px 36px -8px rgba(245, 139, 11, 0.45),
+              inset 0 1px 0 rgba(255, 255, 255, 0.48);
 }
 .s-btn-gold:hover {
   filter: brightness(1.06);
   transform: translateY(-2px);
-  box-shadow: 0 22px 44px -8px rgba(201, 162, 39, 0.58),
-              inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  box-shadow: 0 22px 44px -8px rgba(245, 139, 11, 0.56),
+              inset 0 1px 0 rgba(255, 255, 255, 0.58);
 }
 .s-btn-gold:active {
   transform: translateY(0);
@@ -140,15 +142,15 @@ body {
 }
 
 .gold-rim-card {
-  background: linear-gradient(135deg, rgba(201, 162, 39, 0.62) 0%, rgba(226, 232, 240, 0.9) 50%, color-mix(in srgb, var(--accent-primary) 42%, transparent) 100%);
+  background: linear-gradient(135deg, rgba(245, 139, 11, 0.55) 0%, rgba(184, 18, 94, 0.32) 48%, color-mix(in srgb, var(--accent-primary) 52%, transparent) 100%);
   padding: 1.5px;
   border-radius: 1.5rem;
-  box-shadow: 0 14px 36px -14px rgba(11, 29, 58, 0.1);
+  box-shadow: 0 14px 36px -14px rgba(6, 30, 71, 0.12);
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
 }
 .gold-rim-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 24px 48px -16px rgba(11, 29, 58, 0.18), 0 0 24px -6px rgba(201, 162, 39, 0.22);
+  box-shadow: 0 24px 48px -16px rgba(6, 30, 71, 0.2), 0 0 24px -6px rgba(245, 139, 11, 0.22);
 }
 
 .placeholder-editor-box {
@@ -159,8 +161,9 @@ body {
 /* Subtle Ambient Hero Mesh & Fine Clinical Grid */
 .hero-radial-glow {
   background-image:
-    radial-gradient(circle at 82% 18%, color-mix(in srgb, var(--accent-primary) 32%, transparent) 0%, transparent 52%),
-    radial-gradient(circle at 12% 86%, color-mix(in srgb, var(--accent-gold) 22%, transparent) 0%, transparent 48%);
+    radial-gradient(circle at 82% 18%, color-mix(in srgb, var(--accent-rose) 30%, transparent) 0%, transparent 52%),
+    radial-gradient(circle at 14% 85%, color-mix(in srgb, var(--accent-gold) 24%, transparent) 0%, transparent 48%),
+    radial-gradient(circle at 48% 50%, color-mix(in srgb, var(--accent-primary) 26%, transparent) 0%, transparent 60%);
 }
 
 .clinical-grid-pattern {
@@ -264,10 +267,64 @@ body {
   }
 }
 
+@keyframes ctaGoldPulseGlow {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 16px 36px -8px rgba(245, 139, 11, 0.48),
+                0 0 0 0 rgba(245, 139, 11, 0.45),
+                inset 0 1px 0 rgba(255, 255, 255, 0.48);
+  }
+  50% {
+    transform: scale(1.025);
+    box-shadow: 0 20px 44px -6px rgba(245, 139, 11, 0.62),
+                0 0 0 10px rgba(245, 139, 11, 0),
+                inset 0 1px 0 rgba(255, 255, 255, 0.58);
+  }
+}
+
+.s-btn-orange {
+  background: linear-gradient(135deg, #FF8C00 0%, #F57200 52%, #D95400 100%);
+  color: #FFFFFF;
+  box-shadow: 0 16px 36px -8px rgba(245, 114, 0, 0.45),
+              inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+.s-btn-orange:hover {
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+  box-shadow: 0 22px 44px -8px rgba(245, 114, 0, 0.56),
+              inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+.s-btn-orange:active {
+  transform: translateY(0);
+}
+
+@keyframes ctaOrangePulseGlow {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 16px 36px -8px rgba(245, 114, 0, 0.45),
+                0 0 0 0 rgba(245, 114, 0, 0.42),
+                inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  }
+  50% {
+    transform: scale(1.025);
+    box-shadow: 0 20px 44px -6px rgba(245, 114, 0, 0.58),
+                0 0 0 10px rgba(245, 114, 0, 0),
+                inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  }
+}
+
 .hero-btn-pulse {
   animation: ctaPulseGlow 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
 }
-.hero-btn-pulse:hover {
+.s-btn-gold.hero-btn-pulse {
+  animation: ctaGoldPulseGlow 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+.s-btn-orange.hero-btn-pulse {
+  animation: ctaOrangePulseGlow 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+.hero-btn-pulse:hover,
+.s-btn-gold.hero-btn-pulse:hover,
+.s-btn-orange.hero-btn-pulse:hover {
   animation-play-state: paused;
 }
 
@@ -327,4 +384,50 @@ body {
     rgba(255, 255, 255, 0.08) 55%,
     rgba(255, 255, 255, 0.15) 100%
   );
+}
+
+/* Light Liquid Glass Pill Surface (for #FFF9EF Warm Ivory Hero) */
+.liquid-glass-pill-light {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(255, 249, 239, 0.62) 55%,
+    rgba(255, 255, 255, 0.82) 100%
+  );
+  backdrop-filter: blur(18px) saturate(165%);
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  border: 1px solid rgba(11, 78, 168, 0.14);
+  box-shadow:
+    0 12px 28px -10px rgba(6, 30, 71, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1px 0 rgba(245, 139, 11, 0.12);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.28s ease,
+              box-shadow 0.28s ease;
+}
+.liquid-glass-pill-light::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.65) 0%,
+    rgba(255, 255, 255, 0) 45%
+  );
+  pointer-events: none;
+}
+.liquid-glass-pill-light:hover {
+  transform: translateY(-2px);
+  border-color: rgba(11, 78, 168, 0.32);
+  box-shadow:
+    0 16px 32px -10px rgba(6, 30, 71, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.clinical-grid-pattern-light {
+  background-image: linear-gradient(to right, rgba(6, 30, 71, 0.035) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(6, 30, 71, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
 }

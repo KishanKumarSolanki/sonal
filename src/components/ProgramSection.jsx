@@ -22,7 +22,7 @@ export default function ProgramSection() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Program Introduction Editorial Split */}
         <Reveal className="mb-16 space-y-8">
-          <div className="max-w-3xl mx-auto text-center space-y-4">
+          <div className="max-w-4xl mx-auto text-center space-y-4">
             <span className="s-badge inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-display font-bold uppercase tracking-wider">
               <GraduationCap className="w-4 h-4" />
               Structured Clinical Mentorship
@@ -30,15 +30,15 @@ export default function ProgramSection() {
 
             <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl s-text-heading leading-tight">
               That's Why I Created the{' '}
-              <span className="s-text-primary underline decoration-amber-400/75 decoration-2 underline-offset-4">
-                [PROGRAM NAME]
+              <span className="s-text-primary underline decoration-[#F58B0B]/80 decoration-2 underline-offset-4">
+                Advanced Mentorship in Maternal and Fetal Medicine
               </span>
               .
             </h2>
           </div>
 
           <div className="rounded-3xl border s-border s-bg-card shadow-xl shadow-slate-900/5 overflow-hidden relative">
-            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-teal-500/50 to-transparent" />
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#0B4EA8] via-[#B8125E] to-[#F58B0B]" />
             <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
               <div className="lg:col-span-5 relative min-h-[240px] bg-slate-900 group overflow-hidden">
                 <img
@@ -59,7 +59,7 @@ export default function ProgramSection() {
 
               <div className="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-center text-left bg-white">
                 <div className="rounded-2xl bg-white border s-border p-6 sm:p-7 relative overflow-hidden shadow-xs">
-                  <div className="absolute top-0 bottom-0 left-0 w-1 bg-gradient-to-b from-amber-400 via-amber-500/80 to-teal-500" />
+                  <div className="absolute top-0 bottom-0 left-0 w-1 bg-gradient-to-b from-[#0B4EA8] via-[#B8125E] to-[#F58B0B]" />
                   <div className="pl-3 space-y-2.5">
                     <div className="flex items-center gap-2 text-[11px] font-display font-bold uppercase tracking-[0.14em] s-text-gold">
                       <Sparkles className="w-3.5 h-3.5" />
@@ -93,7 +93,7 @@ export default function ProgramSection() {
                 const Icon = PILLAR_ICONS[pillar.iconName];
                 return (
                   <div key={pillar.id} className="luxury-card rounded-2xl p-6 relative overflow-hidden group">
-                    <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-amber-400/45 to-transparent" />
+                    <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-blue-600/40 via-rose-500/45 to-amber-500/45" />
                     <div className="flex items-center justify-between mb-5">
                       <div className={`p-[1.5px] rounded-2xl ${pillar.rimClass} transition-transform duration-300 group-hover:scale-105`}>
                         <div

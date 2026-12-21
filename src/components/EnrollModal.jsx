@@ -74,7 +74,7 @@ export default function EnrollModal({ isOpen, onClose }) {
                 Doctor Eligibility Verification
               </span>
               <h3 id="enroll-modal-title" className="font-serif font-bold text-2xl s-text-heading">
-                Enroll in the Mentorship Program
+                Enroll in Advanced Mentorship in Maternal and Fetal Medicine
               </h3>
               <p className="text-xs sm:text-sm s-text-muted">
                 To enroll in this program, you must be PCPNDT registered. Please verify your medical credentials below.
@@ -92,7 +92,7 @@ export default function EnrollModal({ isOpen, onClose }) {
                   value={formData.docName}
                   onChange={(e) => setFormData({ ...formData, docName: e.target.value })}
                   placeholder="Dr. Full Name"
-                  className="w-full px-4 py-2.5 rounded-xl border s-border s-bg-page s-text-heading text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
+                  className="w-full px-4 py-2.5 rounded-xl border s-border s-bg-page s-text-heading text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
                 />
               </div>
 
@@ -106,7 +106,7 @@ export default function EnrollModal({ isOpen, onClose }) {
                   value={formData.pcpndtNumber}
                   onChange={(e) => setFormData({ ...formData, pcpndtNumber: e.target.value })}
                   placeholder="e.g., PCPNDT/STATE/XXXX"
-                  className="w-full px-4 py-2.5 rounded-xl border s-border s-bg-page s-text-heading text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
+                  className="w-full px-4 py-2.5 rounded-xl border s-border s-bg-page s-text-heading text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
                 />
               </div>
 
@@ -121,7 +121,7 @@ export default function EnrollModal({ isOpen, onClose }) {
                     value={formData.docCity}
                     onChange={(e) => setFormData({ ...formData, docCity: e.target.value })}
                     placeholder="City / Diagnostic Center"
-                    className="w-full px-4 py-2.5 rounded-xl border s-border s-bg-page s-text-heading text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
+                    className="w-full px-4 py-2.5 rounded-xl border s-border s-bg-page s-text-heading text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
                   />
                 </div>
                 <div>
@@ -134,7 +134,7 @@ export default function EnrollModal({ isOpen, onClose }) {
                     value={formData.docPhone}
                     onChange={(e) => setFormData({ ...formData, docPhone: e.target.value })}
                     placeholder="+91 XXXXX XXXXX"
-                    className="w-full px-4 py-2.5 rounded-xl border s-border s-bg-page s-text-heading text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
+                    className="w-full px-4 py-2.5 rounded-xl border s-border s-bg-page s-text-heading text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"
                   />
                 </div>
               </div>
@@ -146,7 +146,7 @@ export default function EnrollModal({ isOpen, onClose }) {
                   required
                   checked={formData.pcpndtConfirm}
                   onChange={(e) => setFormData({ ...formData, pcpndtConfirm: e.target.checked })}
-                  className="mt-1 w-4 h-4 accent-teal-600 rounded cursor-pointer"
+                  className="mt-1 w-4 h-4 accent-blue-700 rounded cursor-pointer"
                 />
                 <span className="text-xs s-text-body leading-relaxed">
                   I confirm that I am a practicing Radiologist / Sonologist doctor and hold a valid{' '}
@@ -165,7 +165,7 @@ export default function EnrollModal({ isOpen, onClose }) {
           </form>
         ) : (
           <div className="text-center py-6 space-y-4">
-            <div className="w-16 h-16 rounded-full bg-teal-500/15 s-text-primary flex items-center justify-center mx-auto">
+            <div className="w-16 h-16 rounded-full bg-blue-600/12 s-text-primary flex items-center justify-center mx-auto">
               <CheckCircle2 className="w-9 h-9" />
             </div>
             <h4 className="font-serif font-bold text-2xl s-text-heading">

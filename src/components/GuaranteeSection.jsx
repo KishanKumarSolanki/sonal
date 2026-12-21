@@ -15,9 +15,9 @@ export default function GuaranteeSection({ onOpenEnroll }) {
 
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <Reveal>
-          {/* Outer Metallic Champagne-Gold Rim */}
-          <div className="rounded-[34px] p-[2px] bg-gradient-to-br from-amber-300/80 via-slate-200/90 to-teal-500/50 shadow-2xl shadow-slate-900/10">
-            <div className="rounded-[32px] bg-gradient-to-b from-white via-[#FFFDF8] to-[#F4F8FB] p-7 sm:p-12 lg:p-14 text-center space-y-8 relative overflow-hidden">
+          {/* Outer Metallic Logo-Spectrum Rim */}
+          <div className="rounded-[34px] p-[2px] bg-gradient-to-br from-blue-600/60 via-rose-500/45 to-amber-400/75 shadow-2xl shadow-slate-900/12">
+            <div className="rounded-[32px] bg-gradient-to-b from-white via-[#FFFDF9] to-[#F4F7FC] p-7 sm:p-12 lg:p-14 text-center space-y-8 relative overflow-hidden">
               {/* Soft Golden Spotlight Behind Seal */}
               <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-80 h-80 rounded-full bg-amber-300/20 blur-3xl pointer-events-none" />
 
@@ -44,19 +44,19 @@ export default function GuaranteeSection({ onOpenEnroll }) {
                   >
                     <defs>
                       <linearGradient id="goldSealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" stopColor="#F8ECC2" />
-                        <stop offset="50%" stopColor="#D4AF37" />
-                        <stop offset="100%" stopColor="#9A7815" />
+                        <stop offset="0%" stopColor="#FFD26A" />
+                        <stop offset="50%" stopColor="#F58B0B" />
+                        <stop offset="100%" stopColor="#D96506" />
                       </linearGradient>
                     </defs>
                     <circle cx="70" cy="70" r="64" fill="url(#goldSealGrad)" />
-                    <circle cx="70" cy="70" r="56" fill="#081428" stroke="#F8ECC2" strokeWidth="2" />
+                    <circle cx="70" cy="70" r="56" fill="#041A42" stroke="#FDE68A" strokeWidth="2" />
                     <circle
                       cx="70"
                       cy="70"
                       r="49"
                       fill="none"
-                      stroke="#D4AF37"
+                      stroke="#F58B0B"
                       strokeWidth="1"
                       strokeDasharray="3 3"
                     />
@@ -64,7 +64,7 @@ export default function GuaranteeSection({ onOpenEnroll }) {
                       x="70"
                       y="54"
                       textAnchor="middle"
-                      fill="#F8ECC2"
+                      fill="#FDE68A"
                       fontFamily="Plus Jakarta Sans, sans-serif"
                       fontWeight="800"
                       fontSize="22"
