@@ -126,9 +126,9 @@ export default function HeroSection({ onOpenEnroll }) {
               <div className="relative rounded-3xl overflow-hidden aspect-[4/3] bg-slate-900 shadow-2xl shadow-slate-900/15">
                 {!imgError ? (
                   <img
-                    src="/images/clinical-scan-review.jpg"
-                    alt="A fetal medicine specialist reviewing an ultrasound scan"
-                    className="w-full h-full object-cover object-[58%_center] group-hover:scale-[1.03] transition-transform duration-700"
+                    src="/images/hero-image.jpeg"
+                    alt="Dr. Sonal Gupta at her fetal ultrasound diagnostic workstation"
+                    className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-700"
                     onError={() => setImgError(true)}
                   />
                 ) : (
@@ -142,7 +142,7 @@ export default function HeroSection({ onOpenEnroll }) {
                   </div>
                 )}
 
-                <div className="absolute left-5 top-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#031330]/65 px-3.5 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/95 backdrop-blur-md sm:left-6 sm:top-6 sm:text-[11px]">
+                <div className="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#031330]/65 px-3.5 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-white/95 backdrop-blur-md sm:bottom-5 sm:left-5 sm:text-[11px]">
                   <span className="h-1.5 w-1.5 rounded-full bg-amber-300" /> Case-led learning
                 </div>
                 {/* Subtle Bottom Gradient Vignette */}

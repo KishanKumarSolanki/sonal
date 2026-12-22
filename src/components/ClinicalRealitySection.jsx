@@ -137,9 +137,9 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
             <div className="rounded-[28px] p-[1.5px] bg-gradient-to-br from-blue-600/55 via-rose-500/35 to-amber-400/60 shadow-2xl shadow-slate-900/12">
               <div className="rounded-[26.5px] overflow-hidden bg-slate-950 aspect-[4/3] relative group">
                 <img
-                  src="/images/hero-ultrasound.jpg"
-                  alt="A fetal ultrasound scan being reviewed on a diagnostic monitor"
-                  className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
+                  src="/images/imagine-ultrasound-review.jpeg"
+                  alt="Dr. Sonal Gupta closely examining a fetal ultrasound scan on the diagnostic monitor"
+                  className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#031330]/85 via-[#031330]/15 to-transparent" />
 
