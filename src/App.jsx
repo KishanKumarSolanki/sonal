@@ -29,7 +29,7 @@ export default function App() {
 
   const openEnrollModal = () => setIsEnrollOpen(true);
   const closeEnrollModal = () => setIsEnrollOpen(false);
-
+ 
   return (
     <div className="min-h-screen flex flex-col">
       {/* <EligibilityBar /> */}

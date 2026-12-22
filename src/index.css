@@ -16,12 +16,12 @@
   --bg-dark-elevated: #062456;
   --hero-bg: linear-gradient(135deg, #031330 0%, #062863 52%, #2B0A3D 100%);
   --accent-primary: #0B4EA8;
-  --accent-primary-dark: #073A82;
-  --accent-gold: #F58B0B;
+  --accent-primary-dark: #06327C;
+  --accent-gold: #F5820D;
   --accent-gold-light: #FDE68A;
-  --accent-rose: #B8125E;
-  --cta-bg: #0D56BA;
-  --cta-hover: #083E8C;
+  --accent-rose: #EC256B;
+  --cta-bg: #0E5CE0;
+  --cta-hover: #0841A3;
   --cta-text: #FFFFFF;
   --text-heading: #061E47;
   --text-body: #334155;
@@ -93,16 +93,16 @@ body {
 }
 
 .s-btn-primary {
-  background: linear-gradient(135deg, var(--cta-bg) 0%, var(--accent-primary-dark) 100%);
+  background: linear-gradient(135deg, #1266F1 0%, var(--cta-bg) 48%, var(--accent-primary-dark) 100%);
   color: var(--cta-text);
-  box-shadow: 0 14px 32px -8px color-mix(in srgb, var(--cta-bg) 48%, transparent),
-              inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  box-shadow: 0 14px 32px -8px rgba(14, 92, 224, 0.45),
+              inset 0 1px 0 rgba(255, 255, 255, 0.28);
 }
 .s-btn-primary:hover {
   filter: brightness(1.06);
   transform: translateY(-2px);
-  box-shadow: 0 20px 38px -8px color-mix(in srgb, var(--cta-bg) 56%, transparent),
-              inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  box-shadow: 0 20px 40px -8px rgba(14, 92, 224, 0.56),
+              inset 0 1px 0 rgba(255, 255, 255, 0.35);
 }
 .s-btn-primary:active {
   transform: translateY(0);

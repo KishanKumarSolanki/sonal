@@ -42,12 +42,12 @@ export default function Footer({ onOpenEnroll }) {
           </div>
         </div>
 
-        {/* Final Footer CTA Button */}
+        {/* Final Footer Blue CTA Button */}
         <div className="pt-6 border-t s-border text-center">
           <button
             type="button"
             onClick={onOpenEnroll}
-            className="s-btn-gold hero-shimmer-btn group w-full sm:w-auto inline-flex items-center justify-center gap-3 font-display font-extrabold text-sm sm:text-base lg:text-lg px-8 sm:px-10 py-4 rounded-2xl transition-all duration-300 cursor-pointer"
+            className="s-btn-primary hero-shimmer-btn group w-full sm:w-auto inline-flex items-center justify-center gap-3 font-display font-extrabold text-sm sm:text-base lg:text-lg px-8 sm:px-10 py-4 rounded-2xl border border-blue-400/35 transition-all duration-300 cursor-pointer"
           >
             <span>YES ! I WANT TO Join the Mentorship Program</span>
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform shrink-0" />

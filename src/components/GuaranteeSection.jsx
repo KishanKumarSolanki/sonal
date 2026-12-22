@@ -111,13 +111,17 @@ export default function GuaranteeSection({ onOpenEnroll }) {
                 </div>
               </div>
 
-              {/* Exact Guarantee Copy */}
+              {/* Exact Guarantee Copy — Orange Heading + Pink Highlight */}
               <div className="space-y-4 max-w-2xl mx-auto relative z-10">
                 <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-[42px] s-text-heading tracking-tight">
-                  100% Money-Back Guarantee
+                  <span className="text-[#EA6A00]">100% Money-Back</span> Guarantee
                 </h2>
-                <p className="font-display font-bold text-lg sm:text-xl s-text-primary leading-snug">
-                  This program comes with a 100% Money-Back Guarantee for 30 Days.
+                <p className="font-display font-bold text-lg sm:text-xl s-text-heading leading-snug">
+                  This program comes with a{' '}
+                  <span className="text-[#880E4F] bg-[#EC256B]/10 px-1.5 py-0.5 rounded-md underline decoration-[#EC256B] decoration-2 underline-offset-4">
+                    100% Money-Back Guarantee for 30 Days
+                  </span>
+                  .
                 </p>
                 <div className="space-y-2 text-base sm:text-lg s-text-body leading-relaxed">
                   <p>Join the program and experience it.</p>
@@ -140,13 +144,13 @@ export default function GuaranteeSection({ onOpenEnroll }) {
                 ))}
               </div>
 
-              {/* Final High-Impact Shimmer Gold CTA Button */}
+              {/* Final High-Impact Blue CTA Button */}
               <div className="pt-2 relative z-10 space-y-4">
                 <div>
                   <button
                     type="button"
                     onClick={onOpenEnroll}
-                    className="s-btn-gold hero-shimmer-btn group w-full sm:w-auto inline-flex items-center justify-center gap-3 font-display font-extrabold text-sm sm:text-lg lg:text-xl px-8 sm:px-12 py-5 rounded-2xl transition-all duration-300 cursor-pointer"
+                    className="s-btn-primary hero-shimmer-btn hero-btn-pulse group w-full sm:w-auto inline-flex items-center justify-center gap-3 font-display font-extrabold text-sm sm:text-lg lg:text-xl px-8 sm:px-12 py-5 rounded-2xl border border-blue-400/35 transition-all duration-300 cursor-pointer"
                   >
                     <span>YES ! I WANT TO Join the Mentorship Program</span>
                     <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform shrink-0" />

@@ -151,7 +151,9 @@ export default function BonusesSection() {
           </div>
 
           <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-[42px] s-text-heading leading-tight">
-            You'll Also Get 5 Special Bonuses When You Join the Program
+            You'll Also Get{' '}
+            <span className="text-[#EA6A00]">5 Special Bonuses</span>{' '}
+            When You Join the Program
           </h2>
           <div className="w-20 h-1 rounded-full bg-gradient-to-r from-[#0B4EA8] via-[#B8125E] to-[#F58B0B] mx-auto" />
         </Reveal>

@@ -22,7 +22,7 @@ const MENTOR_CREDENTIALS = [
 
 function Highlight({ children }) {
   return (
-    <span className="font-semibold text-[#061E47] bg-[#FF8C00]/12 px-1 py-0.5 rounded underline decoration-[#F57200] decoration-2 underline-offset-4">
+    <span className="font-semibold text-[#880E4F] bg-[#EC256B]/10 px-1.5 py-0.5 rounded underline decoration-[#EC256B] decoration-2 underline-offset-4">
       {children}
     </span>
   );
@@ -100,12 +100,12 @@ export default function MentorSection() {
                     <div className="h-px flex-1 bg-gradient-to-r from-amber-400/55 to-transparent" />
                   </div>
 
-                  {/* Editorial Serif Heading With Logo-Palette Accent Rule */}
+                  {/* Editorial Serif Heading With Orange Highlight & Logo-Palette Accent Rule */}
                   <div className="space-y-2.5">
                     <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-[42px] s-text-heading leading-tight">
-                      Who Am I?
+                      Who <span className="text-[#EA6A00]">Am I?</span>
                     </h2>
-                    <div className="w-20 h-1 rounded-full bg-gradient-to-r from-[#0B4EA8] via-[#B8125E] to-[#F58B0B]" />
+                    <div className="w-20 h-1 rounded-full bg-gradient-to-r from-[#0B4EA8] via-[#EC256B] to-[#F5820D]" />
                   </div>
 
                   {/* Dr. Sonal Gupta's Authentic Clinical Story */}
@@ -137,10 +137,10 @@ export default function MentorSection() {
                       </p>
 
                       <div className="pt-2 border-t s-border flex items-start gap-2.5">
-                        <Quote className="w-4 h-4 s-text-gold shrink-0 mt-1" />
+                        <Quote className="w-4 h-4 text-[#EC256B] shrink-0 mt-1" />
                         <p className="font-serif italic font-semibold text-base sm:text-[17px] s-text-heading leading-snug">
                           If you are ready to go further in fetal medicine, I would be{' '}
-                          <span className="underline decoration-[#F57200] decoration-2 underline-offset-4 bg-[#FF8C00]/12 px-1 rounded">
+                          <span className="text-[#880E4F] underline decoration-[#EC256B] decoration-2 underline-offset-4 bg-[#EC256B]/10 px-1.5 py-0.5 rounded">
                             honoured to guide you
                           </span>.
                         </p>

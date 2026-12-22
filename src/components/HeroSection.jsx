@@ -80,23 +80,30 @@ export default function HeroSection({ onOpenEnroll }) {
               <Sparkles className="w-3.5 h-3.5 text-[#B8125E] hidden sm:inline" />
             </div>
 
-            {/* Main Headline */}
+            {/* Main Headline — Orange Highlight */}
             <h1 className="font-serif font-bold text-3xl sm:text-4xl lg:text-[44px] leading-[1.15] tracking-tight text-[#061E47]">
-              Upgrade Your Fetal Medicine Expertise With Structured Training, Personal Guidance, and Case-Based Learning.
+              Upgrade Your Fetal Medicine Expertise With{' '}
+              <span className="text-[#EA6A00]">
+                Structured Training, Personal Guidance, and Case-Based Learning.
+              </span>
             </h1>
 
-            {/* Subheadline */}
+            {/* Subheadline — Pink Highlight */}
             <p className="text-base sm:text-lg text-[#334155] leading-relaxed max-w-xl mx-auto lg:mx-0 font-normal">
-              So you can handle challenging fetal ultrasound cases with greater confidence, make better-informed decisions, and give your patients the right guidance.
+              So you can{' '}
+              <span className="font-semibold text-[#880E4F] bg-[#EC256B]/10 px-1.5 py-0.5 rounded-md underline decoration-[#EC256B]/70 decoration-2 underline-offset-4">
+                handle challenging fetal ultrasound cases with greater confidence
+              </span>
+              , make better-informed decisions, and give your patients the right guidance.
             </p>
 
-            {/* Primary & Secondary Pulse Buttons */}
+            {/* Primary & Secondary Blue CTA Buttons */}
             <div className="pt-2">
               <div className="flex flex-col sm:flex-row sm:items-center justify-center lg:justify-start gap-3.5">
                 <button
                   type="button"
                   onClick={onOpenEnroll}
-                  className="s-btn-orange hero-shimmer-btn hero-btn-pulse group w-full sm:w-auto inline-flex items-center justify-center gap-3 font-display font-extrabold text-sm sm:text-base px-8 py-4 rounded-2xl border border-orange-300/50 transition-all duration-300 cursor-pointer"
+                  className="s-btn-primary hero-shimmer-btn hero-btn-pulse group w-full sm:w-auto inline-flex items-center justify-center gap-3 font-display font-extrabold text-sm sm:text-base px-8 py-4 rounded-2xl border border-blue-400/35 transition-all duration-300 cursor-pointer"
                 >
                   <span>GET INSTANT ACCESS TODAY</span>
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -104,10 +111,10 @@ export default function HeroSection({ onOpenEnroll }) {
 
                 <a
                   href="#the-program"
-                  className="hero-btn-secondary-pulse w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/95 hover:bg-white border border-amber-400/55 hover:border-[#0B4EA8]/50 text-[#061E47] font-display font-semibold text-sm transition-all duration-200 shadow-sm"
+                  className="hero-btn-secondary-pulse w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-2xl bg-white/95 hover:bg-blue-50/70 border border-[#0B4EA8]/35 hover:border-[#0B4EA8] text-[#061E47] font-display font-semibold text-sm transition-all duration-200 shadow-sm"
                 >
                   <span>Explore Program</span>
-                  <ArrowDown className="w-4 h-4 text-[#B8125E]" />
+                  <ArrowDown className="w-4 h-4 text-[#0B4EA8]" />
                 </a>
               </div>
             </div>

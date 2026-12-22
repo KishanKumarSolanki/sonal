@@ -8,11 +8,11 @@ import {
   X,
 } from 'lucide-react';
 
-// Paste your deployed Google Apps Script Web App URL (/exec) directly below:
+// Deployed Google Apps Script Web App URL (/exec)
 // Connected Sheet: https://docs.google.com/spreadsheets/d/1kOeB1go_1NftyCuv9pyT3QPzItdZ79OqXGTZYIlu03E/edit?gid=0#gid=0
-const GOOGLE_SCRIPT_PLACEHOLDER = 'PASTE_YOUR_GOOGLE_WEB_APP_URL_HERE';
 const GOOGLE_SCRIPT_URL =
-  import.meta.env.VITE_GOOGLE_SCRIPT_URL || GOOGLE_SCRIPT_PLACEHOLDER;
+  import.meta.env.VITE_GOOGLE_SCRIPT_URL ||
+  'https://script.google.com/macros/s/AKfycbz_9322HIpL_fqDTCkgEVvqH6NtBsiBEi0c3bor9weOn1qYJbj96thg6ZrMKhmo7kHr/exec';
 
 const INITIAL_FORM = {
   docName: '',
@@ -67,10 +67,8 @@ export default function EnrollModal({ isOpen, onClose }) {
     setSubmitError('');
 
     const trimmedUrl = GOOGLE_SCRIPT_URL.trim();
-    if (!trimmedUrl || trimmedUrl === GOOGLE_SCRIPT_PLACEHOLDER) {
-      setSubmitError(
-        'Google Web App URL add nahi hai. EnrollModal.jsx me GOOGLE_SCRIPT_URL par apna deployed /exec URL paste karein.'
-      );
+    if (!trimmedUrl) {
+      setSubmitError('Google Web App URL missing hai.');
       return;
     }
 

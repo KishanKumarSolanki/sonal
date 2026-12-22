@@ -30,7 +30,7 @@ export default function ProgramSection() {
 
             <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl s-text-heading leading-tight">
               That's Why I Created the{' '}
-              <span className="s-text-primary underline decoration-[#F58B0B]/80 decoration-2 underline-offset-4">
+              <span className="text-[#EA6A00] underline decoration-[#EC256B]/70 decoration-2 underline-offset-4">
                 Advanced Mentorship in Maternal and Fetal Medicine
               </span>
               .
@@ -82,7 +82,8 @@ export default function ProgramSection() {
         <Reveal className="space-y-10">
           <div className="text-center max-w-2xl mx-auto">
             <h3 className="font-serif font-bold text-2xl sm:text-3xl lg:text-4xl s-text-heading">
-              Here's What You'll Get Inside the Program
+              Here's What You'll Get{' '}
+              <span className="text-[#EA6A00]">Inside the Program</span>
             </h3>
           </div>
 

@@ -125,7 +125,7 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
           </div>
 
           <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl s-text-heading tracking-tight">
-            Imagine This...
+            Imagine <span className="text-[#EA6A00]">This...</span>
           </h2>
           <div className="w-20 h-1 rounded-full bg-gradient-to-r from-[#0B4EA8] via-[#B8125E] to-[#F58B0B] mx-auto" />
         </Reveal>
@@ -175,13 +175,17 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
               </p>
             </div>
 
-            {/* Light-Luxury Warm Ivory & Saffron Highlight Quote Card */}
-            <div className="rounded-2xl bg-gradient-to-br from-[#FFFDF7] to-[#F4F8FD] p-5 sm:p-6 border border-amber-400/45 shadow-lg shadow-slate-900/6 relative overflow-hidden">
-              <div className="absolute top-0 bottom-0 left-0 w-1 bg-gradient-to-b from-[#0B4EA8] via-[#B8125E] to-[#F58B0B]" />
+            {/* Light-Luxury Pink Highlight Quote Card */}
+            <div className="rounded-2xl bg-gradient-to-br from-[#FFF9FB] to-[#F4F8FD] p-5 sm:p-6 border border-[#EC256B]/30 shadow-lg shadow-slate-900/6 relative overflow-hidden">
+              <div className="absolute top-0 bottom-0 left-0 w-1 bg-gradient-to-b from-[#EC256B] via-[#B8125E] to-[#0B4EA8]" />
               <div className="flex items-start gap-3.5 pl-2">
-                <Quote className="w-5 h-5 s-text-gold shrink-0 mt-0.5" />
+                <Quote className="w-5 h-5 text-[#EC256B] shrink-0 mt-0.5" />
                 <p className="font-medium text-sm sm:text-base s-text-heading leading-relaxed">
-                  You recall what you learned during your previous training, but you're still not completely sure about your interpretation.
+                  You recall what you learned during your previous training, but you're{' '}
+                  <span className="font-semibold text-[#880E4F] bg-[#EC256B]/10 px-1 py-0.5 rounded underline decoration-[#EC256B] decoration-2 underline-offset-4">
+                    still not completely sure about your interpretation
+                  </span>
+                  .
                 </p>
               </div>
             </div>
@@ -196,7 +200,7 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
               <span className="w-1.5 h-1.5 rounded-full bg-[#0B4EA8] shrink-0" />
               <h3 className="font-serif font-bold text-2xl sm:text-3xl lg:text-[38px] s-text-heading tracking-tight leading-tight">
                 Now you have{' '}
-                <span className="italic s-text-rose">questions:</span>
+                <span className="italic text-[#EA6A00]">questions:</span>
               </h3>
               <span className="w-1.5 h-1.5 rounded-full bg-[#F58B0B] shrink-0" />
               <div className="h-px w-10 sm:w-16 bg-gradient-to-l from-transparent to-amber-500/70" />
@@ -250,9 +254,10 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
                 {/* Concise Section Heading */}
                 <div className="text-center max-w-2xl mx-auto space-y-3">
                   <h3 className="font-serif font-bold s-text-heading text-2xl sm:text-3xl lg:text-[34px] leading-snug">
-                    And this isn't necessarily a one-time situation.
+                    And this isn't necessarily a{' '}
+                    <span className="text-[#EA6A00]">one-time situation.</span>
                   </h3>
-                  <div className="w-16 h-1 rounded-full bg-gradient-to-r from-[#0B4EA8] via-[#B8125E] to-[#F58B0B] mx-auto" />
+                  <div className="w-16 h-1 rounded-full bg-gradient-to-r from-[#0B4EA8] via-[#EC256B] to-[#F5820D] mx-auto" />
                 </div>
 
                 {/* Row 1: Concise Case-Review Gap + Custom Image 1 */}
@@ -263,10 +268,18 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
                       <span>The Case-Review Gap</span>
                     </div>
                     <p className="font-serif font-semibold text-lg sm:text-xl s-text-heading leading-snug">
-                      When findings feel uncertain, you want to make the right call.
+                      When findings feel uncertain, you want to{' '}
+                      <span className="text-[#880E4F] bg-[#EC256B]/10 px-1 py-0.5 rounded underline decoration-[#EC256B] decoration-2 underline-offset-4">
+                        make the right call
+                      </span>
+                      .
                     </p>
                     <p className="text-sm sm:text-base s-text-body leading-relaxed">
-                      As your practice grows, new findings require deeper clarity—yet you often don't have an experienced mentor to discuss complex cases with.
+                      As your practice grows, new findings require deeper clarity—yet you often{' '}
+                      <span className="font-semibold text-[#880E4F] bg-[#EC256B]/10 px-1 rounded">
+                        don't have an experienced mentor
+                      </span>{' '}
+                      to discuss complex cases with.
                     </p>
                   </div>
 
@@ -307,17 +320,25 @@ export default function ClinicalRealitySection({ onOpenEnroll }) {
                     </div>
                   </div>
 
-                  <div className="lg:col-span-6 order-1 lg:order-2 rounded-2xl bg-gradient-to-br from-[#FFFDF7] to-[#EFF6FF] border border-amber-400/50 p-6 sm:p-7 space-y-3 shadow-md relative overflow-hidden">
-                    <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#0B4EA8] via-[#B8125E] to-[#F58B0B]" />
-                    <div className="flex items-center gap-2 text-[11px] font-display font-bold uppercase tracking-[0.14em] s-text-gold">
+                  <div className="lg:col-span-6 order-1 lg:order-2 rounded-2xl bg-gradient-to-br from-[#FFF9FB] to-[#EFF6FF] border border-[#EC256B]/25 p-6 sm:p-7 space-y-3 shadow-md relative overflow-hidden">
+                    <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-[#0B4EA8] via-[#EC256B] to-[#F5820D]" />
+                    <div className="flex items-center gap-2 text-[11px] font-display font-bold uppercase tracking-[0.14em] text-[#B8125E]">
                       <Sparkles className="w-3.5 h-3.5" />
                       <span>Flexible &amp; Structured Solution</span>
                     </div>
                     <p className="font-serif font-semibold text-lg sm:text-xl s-text-heading leading-snug">
-                      You don't have to put your learning on hold.
+                      You don't have to{' '}
+                      <span className="text-[#880E4F] bg-[#EC256B]/10 px-1 py-0.5 rounded underline decoration-[#EC256B] decoration-2 underline-offset-4">
+                        put your learning on hold
+                      </span>
+                      .
                     </p>
                     <p className="text-sm sm:text-base s-text-body leading-relaxed">
-                      Between a busy practice and family life, you need a flexible program to learn on your schedule—with interactive case discussions and direct mentor guidance.
+                      Between a busy practice and family life, you need a flexible program to learn on your schedule—with{' '}
+                      <span className="font-semibold text-[#880E4F] bg-[#EC256B]/10 px-1 rounded">
+                        interactive case discussions and direct mentor guidance
+                      </span>
+                      .
                     </p>
                   </div>
                 </div>

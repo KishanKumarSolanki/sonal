@@ -58,7 +58,7 @@ export default function EligibilitySection() {
           </div>
 
           <h2 className="font-serif font-bold text-3xl sm:text-4xl lg:text-5xl s-text-heading tracking-tight">
-            Who Are Eligible &amp; Is This Right For You?
+            Who Are <span className="text-[#EA6A00]">Eligible</span> &amp; Is This Right For You?
           </h2>
           <div className="w-20 h-1 rounded-full bg-gradient-to-r from-[#0B4EA8] via-[#B8125E] to-[#F58B0B] mx-auto" />
           <p className="text-sm sm:text-base s-text-muted max-w-2xl mx-auto leading-relaxed">
@@ -214,10 +214,10 @@ export default function EligibilitySection() {
                       key={item}
                       className={`flex items-start gap-2.5 p-3.5 rounded-2xl border transition-all duration-500 ease-out cursor-default hover:-translate-y-0.5 hover:shadow-lg hover:shadow-amber-500/18 ${
                         isLast
-                          ? `sm:col-span-2 bg-gradient-to-r from-[#FFFDF7] to-[#EFF6FF] hover:border-amber-400 ${
+                          ? `sm:col-span-2 bg-gradient-to-r from-[#FFF7FA] to-[#EFF6FF] hover:border-[#EC256B]/55 ${
                               isActive
-                                ? '-translate-y-0.5 border-amber-400 shadow-lg shadow-amber-500/20'
-                                : 'border-amber-300/70 shadow-xs'
+                                ? '-translate-y-0.5 border-[#EC256B]/55 shadow-lg shadow-rose-500/15'
+                                : 'border-[#EC256B]/30 shadow-xs'
                             }`
                           : `hover:bg-white hover:border-amber-400/75 ${
                               isActive
@@ -228,12 +228,14 @@ export default function EligibilitySection() {
                     >
                       <CheckCircle2
                         className={`w-4 h-4 shrink-0 mt-0.5 ${
-                          isLast || isActive ? 's-text-gold' : 's-text-primary'
+                          isLast ? 'text-[#EC256B]' : isActive ? 's-text-gold' : 's-text-primary'
                         }`}
                       />
                       <span
                         className={`text-sm leading-relaxed ${
-                          isLast ? 'font-semibold s-text-heading' : 's-text-body'
+                          isLast
+                            ? 'font-semibold text-[#880E4F] underline decoration-[#EC256B]/65 decoration-2 underline-offset-4'
+                            : 's-text-body'
                         }`}
                       >
                         {item}
