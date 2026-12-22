@@ -63,7 +63,7 @@ export default function HeroSection({ onOpenEnroll }) {
       <div className="absolute -bottom-40 left-[-6%] w-[420px] h-[420px] rounded-full bg-blue-600/8 blur-3xl pointer-events-none" />
       <div className="absolute top-1/3 left-1/3 w-[380px] h-[380px] rounded-full bg-amber-400/10 blur-3xl pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-12 sm:py-20 lg:py-24 relative z-10">
         {/* 50% / 50% Two-Column Split */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center">
           {/* Left 50%: Text Left-Aligned on Desktop, Centered on Mobile */}
