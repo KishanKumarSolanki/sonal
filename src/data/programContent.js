@@ -123,7 +123,6 @@ export const ELIGIBILITY_DATA = {
   notGoodFit: [
     'Are doing multimodality work and cannot give at least 2 hours/week',
     'Do not have access to the internet',
-    'Who want to learn non-obstetric ultrasound',
     'Looking for a degree or exam coaching',
     "Want recorded lectures only and won't submit their own images for feedback.",
   ],

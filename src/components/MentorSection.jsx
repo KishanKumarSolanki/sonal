@@ -4,8 +4,8 @@ import Reveal from './Reveal';
 
 const MENTOR_CREDENTIALS = [
   {
-    title: 'FMF Lineage',
-    subtitle: 'Trained under Prof. Kypros Nicolaides',
+    title: 'FMF & Scholar MD',
+    subtitle: 'Prof. Kypros Nicolaides • Student of the Batch',
     Icon: GraduationCap,
   },
   {
@@ -15,7 +15,7 @@ const MENTOR_CREDENTIALS = [
   },
   {
     title: 'Pioneer in Gondia',
-    subtitle: 'Advanced invasive fetal procedures',
+    subtitle: 'Advanced fetal ultrasound & interventions',
     Icon: HeartHandshake,
   },
 ];
@@ -50,9 +50,9 @@ export default function MentorSection() {
                 <div className="lg:col-span-5 s-bg-dark-elevated relative min-h-[460px] lg:min-h-[580px] flex flex-col justify-between p-6 text-white group overflow-hidden">
                   {!imgError ? (
                     <img
-                      src="/images/dr-sonal-portrait.jpg"
+                      src="/images/hero-image.jpeg"
                       alt="Dr. Sonal Gupta - Fetal Medicine Specialist & Mentor"
-                      className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-700"
+                      className="absolute inset-0 w-full h-full object-cover object-[78%_15%] group-hover:scale-[1.03] transition-transform duration-700"
                       onError={() => setImgError(true)}
                     />
                   ) : (
@@ -115,9 +115,10 @@ export default function MentorSection() {
                       <p className="font-medium s-text-heading">
                         I'm Dr. Sonal Gupta, a <Highlight>Fetal Medicine Specialist</Highlight>. I trained directly under{' '}
                         <Highlight>Prof. Kypros Nicolaides</Highlight>, the
-                        physician behind the standard the world now scans by. I carried that training home to
-                        Gondia, where I am the{' '}
-                        <Highlight>first and only specialist offering advanced invasive fetal procedures</Highlight>.
+                        physician behind the standard the world now scans by, and completed a{' '}
+                        <Highlight>1-year Scholar MD Fellowship</Highlight> under stalwarts of fetal medicine in India
+                        with the <Highlight>Student of the Batch award</Highlight>. I carried that training home, where I am a{' '}
+                        <Highlight>pioneer of advanced fetal ultrasound and interventions in Gondia</Highlight>.
                       </p>
 
                       <p>
